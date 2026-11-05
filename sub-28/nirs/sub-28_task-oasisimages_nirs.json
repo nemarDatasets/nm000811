@@ -1,0 +1,10 @@
+{
+  "TaskName": "oasisimages",
+  "SamplingFrequency": 12.0482,
+  "NIRSChannelCount": 24,
+  "NIRSSourceOptodeCount": 12,
+  "NIRSDetectorOptodeCount": 12,
+  "RecordingDuration": 943.461,
+  "RecordingType": "continuous",
+  "SamplingFrequencyNote": "SamplingFrequency is 1 / median sample interval: the time vector is not exactly regular; the exact sample times are in the SNIRF time array"
+}

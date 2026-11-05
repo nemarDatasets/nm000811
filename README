@@ -1,0 +1,63 @@
+# NERD: Neuroimaging EEG and fNIRS Dataset (fNIRS part)
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+Neuroimaging EEG and fNIRS
+
+## Source
+
+- Repository: osf (osf:d5yrf)
+- Dataset DOI: https://doi.org/10.17605/osf.io/d5yrf
+- URL: https://osf.io/d5yrf
+- Creators (repository metadata): Luckiewicz, Adrian; Lysiak, Adam; Ruszczak, Bogdan; Pelc, Mariusz; Jaroslaw Zygarlicki; Kawala-Sterniuk, Aleksandra; Gorzelanczyk, Edward J.
+- Publication year: 2024
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+
+## Contents of this copy
+
+- Recordings converted: 28 of 28 selected (table files in the release); subjects: 28; total duration: 8.157 h.
+- fNIRS recording files found by the census, by format: {'table': 28}. Only the table files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'jpg': 1166, 'csv': 63, 'pdf': 2, 'rtf': 1}. They stay available from the source repository.
+- Tasks (BIDS task labels): oasisimages.
+- Signal type (census): Hb concentration (table names/headers).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 672}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 28 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
+- Participant sex is recorded in the release (line 'Gender: m|f' of fNIRS_stimuli_TXT/stimuli_fnirs<k>.txt) and is not yet carried into participants.tsv.
+
+## Conversion
+
+- signal tables were written to SNIRF 1.1. Raw light-intensity columns became CW amplitude channels (SNIRF dataType 1, one channel per source-detector pair and wavelength); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a).
+- csv per participant (fNIRS_CSV/fnirs<k>_<date-time>.csv): wall-clock time column (date + clock with ms, ~0.093 s steps; parsed to seconds from the first sample, clock values not written), raw intensity at 760 and 850 nm for 12 channels named by 10-5 optode pairs in column order F4-FFC4h, FC4-FFC4h, C4-FCC4h, CP4-CCP4h, P4-CPP4h, FCz-Cz, CPz-Pz, F3-FFC3h, FC3-FFC3h, C3-FCC3h, CP3-CCP3h, P3-CPP3h (channel k = S<k>_D<k>), plus device-derived HbO/HbR/HbT columns.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 28 of 28 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: signal table without a probe layout: source/detector indices are the table channel numbers; time from the clock-time column 'time' relative to the first sample (clock values not written).
+
+## Optode positions
+
+- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
+- Census position class: (e) none.
+
+## Events
+
+- 0 events over all runs.
+- The converted files carry no events. No events.tsv yet. The release's stimulus logs (fNIRS_stimuli_TXT/stimuli_fnirs<k>.txt: start, resting-state crosshair begin/end, questionnaire answers, fixation cross, black screen, OASIS image shown) carry date + clock time on the same date as the fNIRS file's own clock column and fall within the recordings, so they can be aligned by clock difference (assuming one computer clock, not stated in the release); they are not converted in this version.
+
+## Known gaps
+
+- no associated paper identified.
+- fnirs29 and fnirs30 are not converted: their time column has whole-second resolution ('dd-Mon-yyyy hh:mm:ss', 10-12 rows per second share one value), so no time vector, and the rate is not stated anywhere in the release.
+- device and sampling rate not stated in the release (no README or linked paper); the time vector is the file's own clock-time column.
+- which label of each pair is the source and which the detector is not stated: source/detector indices are channel numbers 1-12 in header order (see table_note).
+- the device-derived HbO/HbR/HbT columns are not converted (raw 760/850 intensities only); signal unit not stated -> n/a.
+- events: the stimulus logs fNIRS_stimuli_TXT/stimuli_fnirs<k>.txt share the fNIRS clock (same date, rows inside the recording) and could be aligned; not converted yet. For some participants the log continues 60-150 s past the end of the fNIRS file.
+- participant sex is in the stimulus logs ('Gender:' line), not yet in participants.tsv.
+- file names carry recording date-times; they are never copied (subject label = the fnirs<k> number); EEG_CSV not converted.
+- task label 'oasisimages' from the release folder Images_OASI (OASIS picture set) and the stimuli logs; no task description in the release.
+

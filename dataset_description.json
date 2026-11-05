@@ -1,0 +1,34 @@
+{
+  "Name": "NERD: Neuroimaging EEG and fNIRS Dataset (fNIRS part)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Luckiewicz, Adrian",
+    "Lysiak, Adam",
+    "Ruszczak, Bogdan",
+    "Pelc, Mariusz",
+    "Jaroslaw Zygarlicki",
+    "Kawala-Sterniuk, Aleksandra",
+    "Gorzelanczyk, Edward J."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.17605/osf.io/d5yrf",
+    "https://osf.io/d5yrf"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "7c18783a3b",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.17605/osf.io/d5yrf",
+      "URL": "https://osf.io/d5yrf"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets)."
+}
