@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "NERD: Neuroimaging EEG and fNIRS Dataset (fNIRS part)",
-  "description": "The NERD (Neuroimaging EEG and fNIRS Dataset) fNIRS part contains continuous-wave fNIRS recordings from 28 participants, totalling about 8.2 hours. Recordings were made with 12 channels at 760 and 850 nm during a task using OASIS images, and were converted to BIDS-NIRS in SNIRF format. Stimulus logs, questionnaires and EEG tables are in the original OSF release but were not converted here.",
-  "methods_description": "Raw light intensity at 760 and 850 nm was recorded over 12 channels placed at 10-5 optode pairs over frontal, central and parietal sites. Participants viewed OASIS images in a task with resting-state and questionnaire phases. Source tables were converted to SNIRF 1.1 without filtering, resampling or rescaling. Time vectors were derived from the clock-time column.",
+  "title": "EEG and fNIRS neuroimaging recordings (Luckiewicz et al. 2024)",
+  "description": "Simultaneous EEG and functional near-infrared spectroscopy (fNIRS) recordings from 28 participants who viewed images from the OASIS picture set, with resting-state periods and questionnaires. This BIDS-NIRS (SNIRF) copy contains continuous-wave amplitude data at 760 and 850 nm for 12 channels over sensorimotor and frontoparietal sites, totalling about 8.2 hours. It is a conversion of the public OSF release 'NERD' (Neuroimaging EEG and fNIRS Dataset).",
+  "methods_description": "fNIRS recorded raw light intensity at 760 and 850 nm over 12 channels defined by 10-5 optode pairs (e.g., F4-FFC4h, C3-FCC3h, CPz-Pz), with a sampling step of roughly 0.093 s. Participants performed a resting-state period followed by viewing OASIS images, with stimulus logs recorded separately. Tables were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,21 +24,23 @@
       "term": "fNIRS"
     },
     {
+      "term": "EEG"
+    },
+    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "EEG"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "OASIS image set"
     },
     {
-      "term": "BIDS-NIRS"
-    },
-    {
-      "term": "SNIRF"
+      "term": "visual stimulation"
     }
   ],
   "related_identifiers": [
@@ -64,12 +66,21 @@
     "nirs"
   ],
   "sizes": [
-    "65.98 MB (29 files)"
+    "1.53 GB (307 files)"
   ],
   "formats": [
+    ".csv",
+    ".jpg",
     ".json",
+    ".md",
+    ".pdf",
+    ".png",
+    ".py",
+    ".rtf",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt"
   ],
-  "source_hash": "57083f392a14b15cc5a1508f1ececb01c0bce9162e9a621deea4377ff412b8bd"
+  "source_hash": "19743b8fb3cc6d27e5d2c5d22f82940afda748ef903cb153c2a82d4c5e1c6932"
 }
