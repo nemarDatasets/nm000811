@@ -1,4 +1,4 @@
-# NERD: Neuroimaging EEG and fNIRS Dataset (fNIRS part)
+# EEG and fNIRS neuroimaging recordings (Luckiewicz et al. 2024)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -60,3 +60,10 @@ Neuroimaging EEG and fNIRS
 - participant sex is in the stimulus logs ('Gender:' line), not yet in participants.tsv.
 - file names carry recording date-times; they are never copied (subject label = the fnirs<k> number); EEG_CSV not converted.
 - task label 'oasisimages' from the release folder Images_OASI (OASIS picture set) and the stimuli logs; no task description in the release.
+
+## Source data, code and quality checks (version 1.0.2)
+
+- sourcedata/osf_d5yrf/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.

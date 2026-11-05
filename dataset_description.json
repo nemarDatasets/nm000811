@@ -1,5 +1,5 @@
 {
-  "Name": "NERD: Neuroimaging EEG and fNIRS Dataset (fNIRS part)",
+  "Name": "EEG and fNIRS neuroimaging recordings (Luckiewicz et al. 2024)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",

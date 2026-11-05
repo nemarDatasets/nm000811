@@ -1,0 +1,76 @@
+{
+ "id": "osf_d5yrf",
+ "qc_version": "qc-1",
+ "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/osf_d5yrf/bids",
+ "n_recordings": 28,
+ "n_read": 28,
+ "read_errors": [],
+ "by_type": {
+  "raw": {
+   "recordings": 28,
+   "verdict": "OK",
+   "verdict_counts": {
+    "OK": 28
+   },
+   "reasons": {},
+   "units_channels_tsv": {
+    "n/a": 672
+   },
+   "units_snirf": {
+    "none": 672
+   },
+   "median_channel_sd_p50": 0.00145111,
+   "median_channel_sd_range": [
+    9.73479e-05,
+    0.178014
+   ],
+   "median_level_p50": 0.0622179,
+   "magnitude_suggests": {},
+   "flag_examples": []
+  }
+ },
+ "sampling": {
+  "sfreq_sidecar": {
+   "11.7647": 1,
+   "10.7527": 4,
+   "13.8889": 1,
+   "10.0": 1,
+   "11.3636": 4,
+   "11.1111": 1,
+   "10.8696": 1,
+   "11.236": 2,
+   "10.5263": 1,
+   "12.5": 2,
+   "13.3333": 1,
+   "10.989": 3,
+   "12.6582": 1,
+   "11.6279": 1,
+   "11.9047": 1,
+   "12.3457": 1,
+   "10.6383": 1,
+   "12.0482": 1
+  },
+  "n_mismatch_gt1pct": 0,
+  "max_rel_err": 4e-06,
+  "time_unit": {
+   "s": 28
+  },
+  "n_time_not_increasing": 0,
+  "n_time_gaps": 0,
+  "n_duration_mismatch": 0,
+  "examples": []
+ },
+ "events": {
+  "recordings_with_events_tsv": 0,
+  "events_total": 0,
+  "n_nonnumeric_onset": 0,
+  "n_before_start": 0,
+  "n_after_end": 0,
+  "n_end_after_recording": 0,
+  "recordings_units_suspect": {},
+  "examples_outside": []
+ },
+ "problems": [],
+ "verdict": "OK",
+ "seconds": 2.8
+}

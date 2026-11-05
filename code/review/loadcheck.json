@@ -1,0 +1,856 @@
+{
+ "id": "osf_d5yrf",
+ "n_files": 28,
+ "checked": 28,
+ "files": [
+  {
+   "file": "sub-01/nirs/sub-01_task-oasisimages_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-01_task-oasisimages.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 1.938004% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uniforml"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 11.764725403543567,
+   "n_times": 11681,
+   "sidecar_sfreq": 11.7647,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0556814316660166
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-02/nirs/sub-02_task-oasisimages_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-02_task-oasisimages.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 1.549481% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uniforml"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.752706232318507,
+   "n_times": 9227,
+   "sidecar_sfreq": 10.7527,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.121013406664133
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-oasisimages_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-03_task-oasisimages.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 1.379762% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uniforml"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 13.888900123637672,
+   "n_times": 11928,
+   "sidecar_sfreq": 13.8889,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.6971641480922695
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-oasisimages_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-04_task-oasisimages.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 1.900366% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uniforml"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.000012807984005,
+   "n_times": 14838,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.617957025766373
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-oasisimages_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-05_task-oasisimages.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 1.782270% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uniforml"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 11.363654185056893,
+   "n_times": 11366,
+   "sidecar_sfreq": 11.3636,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.181071937084198
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-06/nirs/sub-06_task-oasisimages_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-06_task-oasisimages.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 1.457017% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uniforml"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 11.111125695884905,
+   "n_times": 11101,
+   "sidecar_sfreq": 11.1111,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0534010585397482
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-07/nirs/sub-07_task-oasisimages_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-07_task-oasisimages.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 1.087106% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uniforml"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.869578853398513,
+   "n_times": 8666,
+   "sidecar_sfreq": 10.8696,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0509838555008173
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-08/nirs/sub-08_task-oasisimages_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-08_task-oasisimages.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 1.107746% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uniforml"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 11.23596477858847,
+   "n_times": 11384,
+   "sidecar_sfreq": 11.236,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06728264689445496
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-oasisimages_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-09_task-oasisimages.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 1.662315% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uniforml"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.526331733049565,
+   "n_times": 10976,
+   "sidecar_sfreq": 10.5263,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0202739126980305
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-oasisimages_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-10_task-oasisimages.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 2.197022% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uniforml"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.75270940086295,
+   "n_times": 11129,
+   "sidecar_sfreq": 10.7527,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0695091001689434
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-11/nirs/sub-11_task-oasisimages_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-11_task-oasisimages.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 3.052699% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uniforml"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.752716284800178,
+   "n_times": 11677,
+   "sidecar_sfreq": 10.7527,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06520271487534045
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-12/nirs/sub-12_task-oasisimages_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-12_task-oasisimages.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 2.250380% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uniforml"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 12.500025754053544,
+   "n_times": 10924,
+   "sidecar_sfreq": 12.5,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.042757174000144005
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-13/nirs/sub-13_task-oasisimages_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-13_task-oasisimages.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 2.275942% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uniforml"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 13.333355757396918,
+   "n_times": 13533,
+   "sidecar_sfreq": 13.3333,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.021726614795625203
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-14/nirs/sub-14_task-oasisimages_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-14_task-oasisimages.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 2.681171% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uniforml"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.989032461742264,
+   "n_times": 13722,
+   "sidecar_sfreq": 10.989,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.211340881884098
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-15/nirs/sub-15_task-oasisimages_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-15_task-oasisimages.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 2.019156% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uniforml"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 12.658250860727001,
+   "n_times": 11107,
+   "sidecar_sfreq": 12.6582,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.578189492225647
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-16/nirs/sub-16_task-oasisimages_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-16_task-oasisimages.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 1.595666% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uniforml"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 11.627921421453586,
+   "n_times": 12845,
+   "sidecar_sfreq": 11.6279,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.324844762682915
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-17/nirs/sub-17_task-oasisimages_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-17_task-oasisimages.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 4.563444% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uniforml"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 12.50004283101528,
+   "n_times": 13319,
+   "sidecar_sfreq": 12.5,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.515278518199921
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-18/nirs/sub-18_task-oasisimages_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-18_task-oasisimages.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 1.782246% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uniforml"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 11.363656801123316,
+   "n_times": 9911,
+   "sidecar_sfreq": 11.3636,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07691020518541335
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-19/nirs/sub-19_task-oasisimages_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-19_task-oasisimages.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 3.515195% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uniforml"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 11.904792880987221,
+   "n_times": 13511,
+   "sidecar_sfreq": 11.9047,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02138548716902735
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-20/nirs/sub-20_task-oasisimages_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-20_task-oasisimages.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 2.681172% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uniforml"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.989029751588916,
+   "n_times": 15704,
+   "sidecar_sfreq": 10.989,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02056420501321555
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-21/nirs/sub-21_task-oasisimages_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-21_task-oasisimages.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 2.867080% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uniforml"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 11.363661354035045,
+   "n_times": 13038,
+   "sidecar_sfreq": 11.3636,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02081802394241095
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-22/nirs/sub-22_task-oasisimages_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-22_task-oasisimages.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 2.651487% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uniforml"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 11.23597755016743,
+   "n_times": 13245,
+   "sidecar_sfreq": 11.236,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0474699437618256
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-23/nirs/sub-23_task-oasisimages_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-23_task-oasisimages.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 1.768340% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uniforml"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 12.345696513204977,
+   "n_times": 12476,
+   "sidecar_sfreq": 12.3457,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02109822258353235
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-24/nirs/sub-24_task-oasisimages_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-24_task-oasisimages.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 1.097742% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uniforml"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.989022564731211,
+   "n_times": 10321,
+   "sidecar_sfreq": 10.989,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02196063287556175
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-25/nirs/sub-25_task-oasisimages_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-25_task-oasisimages.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 1.782223% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uniforml"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 11.36365641872521,
+   "n_times": 10099,
+   "sidecar_sfreq": 11.3636,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.208309717476368
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-26/nirs/sub-26_task-oasisimages_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-26_task-oasisimages.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 2.490099% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uniforml"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.638319586283105,
+   "n_times": 12201,
+   "sidecar_sfreq": 10.6383,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.126888267695904
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-27/nirs/sub-27_task-oasisimages_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-27_task-oasisimages.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 3.052701% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uniforml"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 10.752711260513031,
+   "n_times": 14218,
+   "sidecar_sfreq": 10.7527,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0205527562648058
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-28/nirs/sub-28_task-oasisimages_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-28_task-oasisimages.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 1.829279% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uniforml"
+   ],
+   "n_ch": 24,
+   "types": {
+    "fnirs_cw_amplitude": 24
+   },
+   "n_fnirs": 24,
+   "sfreq": 12.048212161576055,
+   "n_times": 11367,
+   "sidecar_sfreq": 12.0482,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0316817332059145
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 672
+ },
+ "sfreqs": [
+  10.000012807984005,
+  10.526331733049565,
+  10.638319586283105,
+  10.752706232318507,
+  10.75270940086295,
+  10.752711260513031,
+  10.752716284800178,
+  10.869578853398513,
+  10.989022564731211,
+  10.989029751588916,
+  10.989032461742264,
+  11.111125695884905,
+  11.23596477858847,
+  11.23597755016743,
+  11.363654185056893,
+  11.36365641872521,
+  11.363656801123316,
+  11.363661354035045,
+  11.627921421453586,
+  11.764725403543567,
+  11.904792880987221,
+  12.048212161576055,
+  12.345696513204977,
+  12.500025754053544,
+  12.50004283101528,
+  12.658250860727001,
+  13.333355757396918,
+  13.888900123637672
+ ],
+ "annotations_total": 0,
+ "verdict": "LOAD_OK",
+ "seconds": 6.3
+}

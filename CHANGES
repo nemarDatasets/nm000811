@@ -1,3 +1,10 @@
+1.0.2
+  - sourcedata/ added: the original release files exactly as downloaded (478 files, 1,587,728,892 bytes; 815 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+  - code/ added: converter snapshot 7c18783a3b, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
+  - code/qc/ added: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
+  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
+  - Name changed to "EEG and fNIRS neuroimaging recordings (Luckiewicz et al. 2024)" (was "NERD: Neuroimaging EEG and fNIRS Dataset (fNIRS part)").
+
 1.0.1
   - README: events note corrected (the stimulus logs do not all fall within the recordings: 3 start before, 9 end after the fNIRS samples; one-clock alignment not stated, so log events are not converted) and a Known issues section. Data unchanged.
 1.0.0
