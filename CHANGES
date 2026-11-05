@@ -1,0 +1,4 @@
+1.0.1
+  - README: events note corrected (the stimulus logs do not all fall within the recordings: 3 start before, 9 end after the fNIRS samples; one-clock alignment not stated, so log events are not converted) and a Known issues section. Data unchanged.
+1.0.0
+  - Initial private deposit.

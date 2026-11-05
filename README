@@ -19,7 +19,7 @@ Neuroimaging EEG and fNIRS
 
 - Recordings converted: 28 of 28 selected (table files in the release); subjects: 28; total duration: 8.157 h.
 - fNIRS recording files found by the census, by format: {'table': 28}. Only the table files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'jpg': 1166, 'csv': 63, 'pdf': 2, 'rtf': 1}. They stay available from the source repository.
+- Other files in the release, not converted (file type: count, from the census inventory): {'jpg': 1166, 'csv': 35, 'pdf': 2, 'rtf': 1}. They stay available from the source repository.
 - Tasks (BIDS task labels): oasisimages.
 - Signal type (census): Hb concentration (table names/headers).
 - BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 672}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
@@ -47,7 +47,7 @@ Neuroimaging EEG and fNIRS
 ## Events
 
 - 0 events over all runs.
-- The converted files carry no events. No events.tsv yet. The release's stimulus logs (fNIRS_stimuli_TXT/stimuli_fnirs<k>.txt: start, resting-state crosshair begin/end, questionnaire answers, fixation cross, black screen, OASIS image shown) carry date + clock time on the same date as the fNIRS file's own clock column and fall within the recordings, so they can be aligned by clock difference (assuming one computer clock, not stated in the release); they are not converted in this version.
+- The converted files carry no events. No events.tsv yet. The release's stimulus logs (fNIRS_stimuli_TXT/stimuli_fnirs<k>.txt: start, resting-state crosshair begin/end, questionnaire answers, fixation cross, black screen, OASIS image shown) carry date + clock time on the same date as the fNIRS file's own clock column and could be aligned by clock difference only under the assumption of one computer clock, which the release does not state. Checked over the 28 converted recordings: the first log line is 2.6-22 s after the first fNIRS sample in 24 of them, but 9-39 s before it in 3 and 92 s after it in 1; the last log line is after the last fNIRS sample in 9 recordings (by up to 150 s). They are not converted in this version.
 
 ## Known gaps
 
@@ -60,4 +60,3 @@ Neuroimaging EEG and fNIRS
 - participant sex is in the stimulus logs ('Gender:' line), not yet in participants.tsv.
 - file names carry recording date-times; they are never copied (subject label = the fnirs<k> number); EEG_CSV not converted.
 - task label 'oasisimages' from the release folder Images_OASI (OASIS picture set) and the stimuli logs; no task description in the release.
-
