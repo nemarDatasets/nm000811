@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "NERD: Neuroimaging EEG and fNIRS Dataset (fNIRS part)",
+  "description": "The NERD (Neuroimaging EEG and fNIRS Dataset) fNIRS part contains continuous-wave fNIRS recordings from 28 participants, totalling about 8.2 hours. Recordings were made with 12 channels at 760 and 850 nm during a task using OASIS images, and were converted to BIDS-NIRS in SNIRF format. Stimulus logs, questionnaires and EEG tables are in the original OSF release but were not converted here.",
+  "methods_description": "Raw light intensity at 760 and 850 nm was recorded over 12 channels placed at 10-5 optode pairs over frontal, central and parietal sites. Participants viewed OASIS images in a task with resting-state and questionnaire phases. Source tables were converted to SNIRF 1.1 without filtering, resampling or rescaling. Time vectors were derived from the clock-time column.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Luckiewicz, Adrian": {},
     "Lysiak, Adam": {},
@@ -14,6 +19,28 @@
       "orcid": "0000-0001-9334-9700"
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "OASIS image set"
+    },
+    {
+      "term": "BIDS-NIRS"
+    },
+    {
+      "term": "SNIRF"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17605/osf.io/d5yrf",
@@ -31,14 +58,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "NERD: Neuroimaging EEG and fNIRS Dataset (fNIRS part)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "65.98 MB (29 files)"
   ],
@@ -47,29 +71,5 @@
     ".snirf",
     ".tsv"
   ],
-  "description": "The NERD (Neuroimaging EEG and fNIRS Dataset) fNIRS part contains continuous-wave fNIRS recordings from 28 participants, totaling about 8.2 hours, collected during a task using OASIS affective images. Recordings use 12 channels with 760 and 850 nm raw intensities, named by 10-5 optode pairs over frontal, central and parietal sites. This copy is converted to BIDS-NIRS (SNIRF) from the original OSF release.",
-  "methods_description": "Raw intensity tables at 760 and 850 nm for 12 channels were converted to SNIRF 1.1 as CW amplitude channels without filtering, resampling or rescaling. Time vectors were derived from the clock-time column. Stimulus logs and optode positions are not converted.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "OASIS image set"
-    },
-    {
-      "term": "affective images"
-    },
-    {
-      "term": "BIDS-NIRS"
-    },
-    {
-      "term": "EEG"
-    }
-  ],
-  "source_hash": "613dbcb91d5f269959265a290342f1dfba9d15cf89ab733580eb1ab43b7b465e"
+  "source_hash": "57083f392a14b15cc5a1508f1ececb01c0bce9162e9a621deea4377ff412b8bd"
 }
