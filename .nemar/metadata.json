@@ -1,0 +1,75 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Luckiewicz, Adrian": {},
+    "Lysiak, Adam": {},
+    "Ruszczak, Bogdan": {},
+    "Pelc, Mariusz": {},
+    "Jaroslaw Zygarlicki": {},
+    "Kawala-Sterniuk, Aleksandra": {
+      "orcid": "0000-0001-7826-1292"
+    },
+    "Gorzelanczyk, Edward J.": {
+      "orcid": "0000-0001-9334-9700"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/osf.io/d5yrf",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000811",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000811",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "NERD: Neuroimaging EEG and fNIRS Dataset (fNIRS part)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "65.98 MB (29 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "The NERD (Neuroimaging EEG and fNIRS Dataset) fNIRS part contains continuous-wave fNIRS recordings from 28 participants, totaling about 8.2 hours, collected during a task using OASIS affective images. Recordings use 12 channels with 760 and 850 nm raw intensities, named by 10-5 optode pairs over frontal, central and parietal sites. This copy is converted to BIDS-NIRS (SNIRF) from the original OSF release.",
+  "methods_description": "Raw intensity tables at 760 and 850 nm for 12 channels were converted to SNIRF 1.1 as CW amplitude channels without filtering, resampling or rescaling. Time vectors were derived from the clock-time column. Stimulus logs and optode positions are not converted.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "OASIS image set"
+    },
+    {
+      "term": "affective images"
+    },
+    {
+      "term": "BIDS-NIRS"
+    },
+    {
+      "term": "EEG"
+    }
+  ],
+  "source_hash": "613dbcb91d5f269959265a290342f1dfba9d15cf89ab733580eb1ab43b7b465e"
+}
