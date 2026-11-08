@@ -1,0 +1,6 @@
+Repository record: "NERD" = "Neuroimaging EEG and fNIRS Dataset"
+DOI: https://doi.org/10.17605/osf.io/d5yrf
+Journal / year: n/a 2024
+File: 10.17605_osf.io_d5yrf.txt: plain text of the copy at https://api.datacite.org/dois/10.17605%2Fosf.io%2Fd5yrf (n/a); spans flagged by the privacy screen replaced by "[screened]".
+Text licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed. Source of the licence statement: facts lane text/nm000811.meta.json (licence_of_this_copy), retrieved 2026-11-08T15:26:12Z.
+Please cite the repository record; the licence terms above apply to these files.

@@ -1,3 +1,9 @@
+1.0.3
+  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 2bac48cebb23; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
+  - sourcedata/paper/ added: 10.17605_osf.io_d5yrf.txt, LICENSE.txt (CC-BY).
+  - *_nirs.json: Manufacturer added to 28 sidecar files (descriptive fields stated by the repository record); no value from the data changed.
+  - README Known issues: 1 disagreement(s) between the repository record and the data recorded; the data were kept.
+
 1.0.2
   - sourcedata/ added: the original release files exactly as downloaded (478 files, 1,587,728,892 bytes; 815 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot 7c18783a3b, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
