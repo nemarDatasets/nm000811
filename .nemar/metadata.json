@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS, EEG and motion during positive and negative OASIS affective image viewing (Luckiewicz et al. 2024)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 28 participants who viewed positive and negative affective images from the OASIS picture set. The release was originally deposited on OSF as the Neuroimaging EEG and fNIRS Dataset (NERD) and has been converted to BIDS-NIRS (SNIRF). Recordings use 12 source-detector channels at 760 and 850 nm, for a total of about 8.2 hours of data.",
-  "methods_description": "fNIRS was recorded with a Cortivision device, using 12 channels at 760 and 850 nm placed over frontal, central, and parietal sites by 10-5 optode pairs. Participants viewed OASIS positive and negative images while stimulus logs were kept. Raw intensity tables were converted to SNIRF CW amplitude channels without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 28 participants who viewed positive and negative affective images from the OASIS picture set. The original release also includes EEG and motion data. This copy was converted to BIDS-NIRS (SNIRF) from the OSF deposit. It holds continuous-wave amplitude data at 760 and 850 nm over 12 channels, about 8.2 hours in total.",
+  "methods_description": "fNIRS was recorded with a Cortivision device (12 sources, 12 detectors, 760/850 nm) covering frontal, central and parietal sites named by 10-5 optode pairs. Participants viewed OASIS affective images in the oasisimages task. EEG was recorded with a Unicorn Hybrid Black system in the original release. Raw signal tables were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -36,7 +36,9 @@
       "term": "emotion"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -78,5 +80,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "c3680cb15debb3393244fdfc3a07ce03d1863cd7cf78f604254e349414faa903"
+  "source_hash": "bffaf9cd435180417ae3eaabd200be264a0c2b677f1163dd1d4de7ad89a0ff93"
 }
