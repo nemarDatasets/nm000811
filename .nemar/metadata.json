@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS, EEG and motion during positive and negative OASIS affective image viewing (Luckiewicz et al. 2024)",
-  "description": "This dataset contains simultaneous functional near-infrared spectroscopy (fNIRS) recordings, with associated EEG and motion data in the original release, from participants viewing positive and negative affective images from the OASIS picture set. This BIDS-NIRS copy contains 28 participants (about 8.2 hours of recordings) converted to SNIRF as continuous-wave amplitude channels at 760 and 850 nm. It supports research on affective image processing and multimodal neuroimaging.",
-  "methods_description": "fNIRS was recorded with a Cortivision system using 12 channels over frontal, central and parietal sites at 760 and 850 nm, while participants viewed OASIS positive and negative images. EEG was recorded with a Unicorn Hybrid Black in the original release. The conversion kept raw intensities unchanged, without filtering or resampling.",
+  "description": "This dataset contains simultaneous fNIRS and EEG recordings, with motion data, from participants viewing positive and negative affective images from the OASIS picture set. This BIDS-NIRS copy includes 28 participants and about 8.2 hours of fNIRS recordings. The fNIRS data have 12 source-detector channels at 760 and 850 nm and are stored as SNIRF files converted from the original OSF release.",
+  "methods_description": "fNIRS was recorded with a Cortivision device (12 channels, 760/850 nm), and EEG with a Unicorn Hybrid Black. Participants viewed positive and negative OASIS images. Raw intensity tables were converted to SNIRF CW amplitude channels without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,7 +27,7 @@
       "term": "EEG"
     },
     {
-      "term": "affective images"
+      "term": "affective image viewing"
     },
     {
       "term": "OASIS image set"
@@ -36,7 +36,9 @@
       "term": "emotion"
     },
     {
-      "term": "multimodal neuroimaging"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -78,5 +80,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "e1f0e456d94d71db5032d33886f00b2a71dfae01ca04593f68067020b4e602cf"
+  "source_hash": "c5a856d0b6a2ad8c76d81a13f9545ca47e0665a4d2a899ffd60dc793b43fe7ff"
 }
