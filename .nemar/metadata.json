@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS, EEG and motion during positive and negative OASIS affective image viewing (Luckiewicz et al. 2024)",
-  "description": "This dataset contains simultaneous fNIRS and EEG recordings, with motion data, from participants viewing positive and negative affective images from the OASIS picture set. This BIDS-NIRS copy includes 28 participants and about 8.2 hours of fNIRS recordings. The fNIRS data have 12 source-detector channels at 760 and 850 nm and are stored as SNIRF files converted from the original OSF release.",
-  "methods_description": "fNIRS was recorded with a Cortivision device (12 channels, 760/850 nm), and EEG with a Unicorn Hybrid Black. Participants viewed positive and negative OASIS images. Raw intensity tables were converted to SNIRF CW amplitude channels without filtering, resampling or rescaling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 28 participants who viewed positive and negative affective images from the OASIS picture set. The release was originally deposited on OSF as the Neuroimaging EEG and fNIRS Dataset (NERD) and has been converted to BIDS-NIRS (SNIRF). Recordings use 12 source-detector channels at 760 and 850 nm, for a total of about 8.2 hours of data.",
+  "methods_description": "fNIRS was recorded with a Cortivision device, using 12 channels at 760 and 850 nm placed over frontal, central, and parietal sites by 10-5 optode pairs. Participants viewed OASIS positive and negative images while stimulus logs were kept. Raw intensity tables were converted to SNIRF CW amplitude channels without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -36,9 +36,7 @@
       "term": "emotion"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "near-infrared spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -80,5 +78,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "c5a856d0b6a2ad8c76d81a13f9545ca47e0665a4d2a899ffd60dc793b43fe7ff"
+  "source_hash": "c3680cb15debb3393244fdfc3a07ce03d1863cd7cf78f604254e349414faa903"
 }
