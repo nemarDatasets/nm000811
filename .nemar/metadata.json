@@ -1,16 +1,20 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS, EEG and motion during positive and negative OASIS affective image viewing (Luckiewicz et al. 2024)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 28 participants who viewed positive and negative affective images from the OASIS picture set. The original release also includes simultaneous EEG and motion data. This copy converts the fNIRS tables to BIDS-NIRS (SNIRF 1.1), using 12 channels at 760 and 850 nm over frontal, central and parietal sites, with a total duration of about 8.2 hours.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a Cortivision device, with 12 source-detector channels at 760 and 850 nm placed by 10-5 optode pairs. EEG was recorded with a Unicorn Hybrid Black. Participants viewed OASIS positive and negative images, with resting-state, fixation and questionnaire phases logged in stimulus files. Raw intensity tables were converted unchanged to SNIRF without filtering or resampling.",
+  "title": "NERD: Neuroimaging EEG and fNIRS Dataset (fNIRS part)",
+  "description": "This dataset contains continuous-wave fNIRS recordings from 28 participants who viewed positive and negative affective images from the OASIS picture set. Recordings use 12 source-detector channels at 760 and 850 nm and are provided in BIDS-NIRS (SNIRF) format. The release derives from a multimodal neuroimaging collection that also includes EEG and motion data.",
+  "methods_description": "fNIRS was recorded with a Cortivision device using 12 sources and 12 detectors at 760 and 850 nm, over frontal, central and parietal sites placed according to the 10-5 system. Participants viewed OASIS affective images in a task labelled oasisimages. Raw intensity tables were converted to SNIRF CW amplitude channels without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
-    "Luckiewicz, Adrian": {},
+    "Luckiewicz, Adrian": {
+      "orcid": "0000-0001-7771-4827"
+    },
     "Lysiak, Adam": {},
     "Ruszczak, Bogdan": {},
-    "Pelc, Mariusz": {},
+    "Pelc, Mariusz": {
+      "orcid": "0000-0003-2818-1010"
+    },
     "Jaroslaw Zygarlicki": {},
     "Kawala-Sterniuk, Aleksandra": {
       "orcid": "0000-0001-7826-1292"
@@ -24,7 +28,9 @@
       "term": "fNIRS"
     },
     {
-      "term": "EEG"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "affective image viewing"
@@ -33,10 +39,13 @@
       "term": "OASIS image set"
     },
     {
-      "term": "emotion"
+      "term": "Emotion-Focused Therapy",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000071441"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "EEG"
     }
   ],
   "related_identifiers": [
@@ -54,6 +63,11 @@
       "identifier": "https://nemar.org/dataset/nm000811",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1007/978-981-96-5887-9_20",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -78,5 +92,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "bffaf9cd435180417ae3eaabd200be264a0c2b677f1163dd1d4de7ad89a0ff93"
+  "source_hash": "b73a462156743c5493eac1627c11245d6a7d189df73a02608d62aa18ab607d24"
 }
