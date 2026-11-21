@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS, EEG and motion during positive and negative OASIS affective image viewing (Luckiewicz et al. 2024)",
+  "Name": "NERD: Neuroimaging EEG and fNIRS Dataset (fNIRS part)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -14,7 +14,8 @@
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.17605/osf.io/d5yrf",
-    "https://osf.io/d5yrf"
+    "https://osf.io/d5yrf",
+    "https://doi.org/10.1007/978-981-96-5887-9_20"
   ],
   "GeneratedBy": [
     {
@@ -32,5 +33,8 @@
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
   "DatasetVersion": "1.0.1",
-  "Version": "1.0.10"
+  "Version": "1.0.10",
+  "EthicsApprovals": [
+    "Bioethics Committee of the Nicolaus Copernicus University in Torun–Collegium Medicum in Bydgoszcz, Poland (protocol no. KB 416/2008)"
+  ]
 }
