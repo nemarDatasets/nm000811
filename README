@@ -35,7 +35,6 @@ Neuroimaging EEG and fNIRS
 - csv per participant (fNIRS_CSV/fnirs<k>_<date-time>.csv): wall-clock time column (date + clock with ms, ~0.093 s steps; parsed to seconds from the first sample, clock values not written), raw intensity at 760 and 850 nm for 12 channels named by 10-5 optode pairs in column order F4-FFC4h, FC4-FFC4h, C4-FCC4h, CP4-CCP4h, P4-CPP4h, FCz-Cz, CPz-Pz, F3-FFC3h, FC3-FFC3h, C3-FCC3h, CP3-CCP3h, P3-CPP3h (channel k = S<k>_D<k>), plus device-derived HbO/HbR/HbT columns.
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 28 of 28 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Notes from the readers: signal table without a probe layout: source/detector indices are the table channel numbers; time from the clock-time column 'time' relative to the first sample (clock values not written).
 
 ## Optode positions
@@ -80,3 +79,6 @@ Neuroimaging EEG and fNIRS
 ## Known issues
 
 - Paper/report check, participants.n: the repository record states 30 (doi:10.17605/osf.io/d5yrf, record > OSF wiki Study description, paragraph 18); the deposited data show 28 (match note: the record states 30 fNIRS subjects; the release as converted holds 28 fNIRS recordings). The data were kept as released (raw data are the reference).
+## SNIRF container notes
+- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
+- All 28 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
