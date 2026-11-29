@@ -1,4 +1,6 @@
-# fNIRS, EEG and motion during positive and negative OASIS affective image viewing (Luckiewicz et al. 2024)
+# NERD: Neuroimaging EEG and fNIRS Dataset (fNIRS part)
+
+In short: fNIRS, EEG and motion during positive and negative OASIS affective image viewing (Luckiewicz et al. 2024).
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 

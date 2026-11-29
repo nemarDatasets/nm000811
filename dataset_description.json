@@ -32,8 +32,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "DatasetVersion": "1.0.1",
-  "Version": "1.0.11",
+  "DatasetVersion": "1.0.12",
+  "Version": "1.0.12",
   "EthicsApprovals": [
     "Bioethics Committee of the Nicolaus Copernicus University in Torun–Collegium Medicum in Bydgoszcz, Poland (protocol no. KB 416/2008)"
   ]
