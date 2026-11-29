@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "NERD: Neuroimaging EEG and fNIRS Dataset (fNIRS part)",
-  "description": "NERD is a multimodal neuroimaging dataset of functional near-infrared spectroscopy (fNIRS) recordings, with accompanying EEG and motion data in the original release, collected while participants viewed positive and negative affective images from the OASIS picture set. This BIDS-NIRS copy contains 28 fNIRS recordings (about 8.2 hours in total) as raw 760/850 nm light-intensity data across 12 channels over sensorimotor and frontoparietal sites, converted to SNIRF format.",
-  "methods_description": "fNIRS was recorded with a Cortivision device (12 sources, 12 detectors, 760 and 850 nm) while participants viewed OASIS affective images. Stimulus logs and EEG from a Unicorn Hybrid Black system were recorded in the original release. The raw intensity tables were converted to SNIRF 1.1 without filtering, resampling, or rescaling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 28 participants who viewed positive and negative affective images from the OASIS picture set. It is the fNIRS part of the NERD (Neuroimaging EEG and fNIRS Dataset) release, converted to BIDS-NIRS with SNIRF files holding raw 760 and 850 nm continuous-wave intensities from 12 channels. The recordings total about 8.2 hours.",
+  "methods_description": "fNIRS was recorded with a Cortivision device using 12 sources and 12 detectors at 760 and 850 nm, placed at 10-5 positions over frontal, central and parietal areas. Participants viewed positive and negative OASIS affective images. Raw intensity tables were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,7 +28,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "EEG"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "affective image viewing"
@@ -40,9 +40,7 @@
       "term": "emotion"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -73,7 +71,7 @@
     "nirs"
   ],
   "sizes": [
-    "1.53 GB (312 files)"
+    "1.59 GB (340 files)"
   ],
   "formats": [
     ".csv",
@@ -90,5 +88,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "3f54cce098364f8a3187df4dae299ba55e400e6e8ab05ad4b3d2a335bd905ef8"
+  "source_hash": "fb1307199e19216609929f6095c7485e08bfa453ceabc2e6bf3c25b810e7f4c8"
 }
