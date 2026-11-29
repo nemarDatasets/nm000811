@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "NERD: Neuroimaging EEG and fNIRS Dataset (fNIRS part)",
-  "description": "This dataset contains continuous-wave fNIRS recordings from 28 participants who viewed positive and negative affective images from the OASIS picture set. Recordings use 12 source-detector channels at 760 and 850 nm and are provided in BIDS-NIRS (SNIRF) format. The release derives from a multimodal neuroimaging collection that also includes EEG and motion data.",
-  "methods_description": "fNIRS was recorded with a Cortivision device using 12 sources and 12 detectors at 760 and 850 nm, over frontal, central and parietal sites placed according to the 10-5 system. Participants viewed OASIS affective images in a task labelled oasisimages. Raw intensity tables were converted to SNIRF CW amplitude channels without filtering or resampling.",
+  "description": "NERD is a multimodal neuroimaging dataset of functional near-infrared spectroscopy (fNIRS) recordings, with accompanying EEG and motion data in the original release, collected while participants viewed positive and negative affective images from the OASIS picture set. This BIDS-NIRS copy contains 28 fNIRS recordings (about 8.2 hours in total) as raw 760/850 nm light-intensity data across 12 channels over sensorimotor and frontoparietal sites, converted to SNIRF format.",
+  "methods_description": "fNIRS was recorded with a Cortivision device (12 sources, 12 detectors, 760 and 850 nm) while participants viewed OASIS affective images. Stimulus logs and EEG from a Unicorn Hybrid Black system were recorded in the original release. The raw intensity tables were converted to SNIRF 1.1 without filtering, resampling, or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,9 +28,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "EEG"
     },
     {
       "term": "affective image viewing"
@@ -39,13 +37,12 @@
       "term": "OASIS image set"
     },
     {
-      "term": "Emotion-Focused Therapy",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000071441"
+      "term": "emotion"
     },
     {
-      "term": "EEG"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -90,7 +87,8 @@
     ".sh",
     ".snirf",
     ".tsv",
-    ".txt"
+    ".txt",
+    ".yml"
   ],
-  "source_hash": "b73a462156743c5493eac1627c11245d6a7d189df73a02608d62aa18ab607d24"
+  "source_hash": "3f54cce098364f8a3187df4dae299ba55e400e6e8ab05ad4b3d2a335bd905ef8"
 }
