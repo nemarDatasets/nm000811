@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "NERD: Neuroimaging EEG and fNIRS Dataset (fNIRS part)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 28 participants who viewed positive and negative affective images from the OASIS picture set. It is the fNIRS part of the NERD (Neuroimaging EEG and fNIRS Dataset) release, converted to BIDS-NIRS with SNIRF files holding raw 760 and 850 nm continuous-wave intensities from 12 channels. The recordings total about 8.2 hours.",
-  "methods_description": "fNIRS was recorded with a Cortivision device using 12 sources and 12 detectors at 760 and 850 nm, placed at 10-5 positions over frontal, central and parietal areas. Participants viewed positive and negative OASIS affective images. Raw intensity tables were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
+  "title": "\"NERD\" = \"Neuroimaging EEG and fNIRS Dataset\"",
+  "description": "The Neuroimaging EEG and fNIRS Dataset (NERD) contains functional near-infrared spectroscopy (fNIRS) recordings from participants viewing positive and negative affective images from the OASIS picture set. The original release also includes EEG and motion data, but these are not part of this BIDS-NIRS (SNIRF) copy, which contains fNIRS only. The copy covers 28 of the 30 fNIRS participants and about 8.2 hours of 12-channel continuous-wave recordings at 760 and 850 nm. Participants fnirs29 and fnirs30 were not converted because their time column has only whole-second resolution. The conversion keeps the raw intensity signals identical to the source release. No events are included in this copy.",
+  "methods_description": "fNIRS was recorded with a Cortivision device at about 11.76 Hz. It used 12 channels over frontal, central and parietal sites at 760 and 850 nm. Participants viewed positive and negative OASIS affective images. The source signal tables (raw intensities) were converted to SNIRF 1.1 without filtering, resampling or rescaling. The release's stimulus logs, EEG and device-derived HbO/HbR/HbT columns were not converted, so this copy has no events.tsv and no optode positions.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,19 +28,18 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "affective image viewing"
+      "term": "affective images"
     },
     {
       "term": "OASIS image set"
     },
     {
       "term": "emotion"
-    },
-    {
-      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -79,7 +78,6 @@
     ".json",
     ".md",
     ".pdf",
-    ".png",
     ".py",
     ".rtf",
     ".sh",
@@ -88,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "fb1307199e19216609929f6095c7485e08bfa453ceabc2e6bf3c25b810e7f4c8"
+  "source_hash": "1954d5e7fbb4059a373d03aff06890a913f1d72b25355cb4b3bda117a440ab26"
 }
