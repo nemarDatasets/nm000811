@@ -11,7 +11,7 @@ Neuroimaging EEG and fNIRS
 
 ## Citation and contact
 
-Luckiewicz, Adrian, Lysiak, Adam, Ruszczak, Bogdan, Pelc, Mariusz, Jaroslaw Zygarlicki, Kawala-Sterniuk, Aleksandra, Gorzelanczyk, Edward J.. ""NERD" = "Neuroimaging EEG and fNIRS Dataset"". https://osf.io/d5yrf. This deposit is a signal-identical BIDS conversion of that release.
+Luckiewicz, Adrian, Lysiak, Adam, Ruszczak, Bogdan, Pelc, Mariusz, Jaroslaw Zygarlicki, Kawala-Sterniuk, Aleksandra, Gorzelanczyk, Edward J.. ""NERD" = "Neuroimaging EEG and fNIRS Dataset"". https://osf.io/d5yrf. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Source
 
@@ -31,7 +31,7 @@ Luckiewicz, Adrian, Lysiak, Adam, Ruszczak, Bogdan, Pelc, Mariusz, Jaroslaw Zyga
 
 ## At a glance
 
-- 28 participant(s); 28 SNIRF recording(s); task(s): oasisimages; device (sidecar): Cortivision; sampling 11.7647 Hz (conversion is signal-identical; details in Conversion below).
+- 28 participant(s); 28 SNIRF recording(s); task(s): oasisimages; device (sidecar): Cortivision; sampling 11.7647 Hz (conversion is converted from upstream recordings; details in Conversion below).
 
 ## Contents of this copy
 

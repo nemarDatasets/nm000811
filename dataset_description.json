@@ -28,13 +28,14 @@
   "SourceDatasets": [
     {
       "DOI": "10.17605/osf.io/d5yrf",
-      "URL": "https://osf.io/d5yrf"
+      "URL": "https://osf.io/d5yrf",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite Luckiewicz, Adrian, Lysiak, Adam, Ruszczak, Bogdan, Pelc, Mariusz, Jaroslaw Zygarlicki, Kawala-Sterniuk, Aleksandra, Gorzelanczyk, Edward J.. \"\"NERD\" = \"Neuroimaging EEG and fNIRS Dataset\"\". https://osf.io/d5yrf, and this NEMAR deposit.",
   "DatasetVersion": "1.0.13",
   "Version": "1.0.13",
   "EthicsApprovals": [
-    "Bioethics Committee of the Nicolaus Copernicus University in Torun–Collegium Medicum in Bydgoszcz, Poland (protocol no. KB 416/2008)"
+    "Bioethics Committee of the Nicolaus Copernicus University in Torun\u2013Collegium Medicum in Bydgoszcz, Poland (protocol no. KB 416/2008)"
   ]
 }
