@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "\"NERD\" = \"Neuroimaging EEG and fNIRS Dataset\"",
-  "description": "The Neuroimaging EEG and fNIRS Dataset (NERD) contains functional near-infrared spectroscopy recordings from 28 participants who viewed positive and negative affective images from the OASIS picture set. The original release also includes EEG and motion data and stimulus logs. This copy was converted to BIDS-NIRS (SNIRF) from the public OSF release, with 12 source-detector channels at 760 and 850 nm recorded on a Cortivision device.",
-  "methods_description": "fNIRS was recorded with a Cortivision device at about 11.76 Hz using 12 channels over frontal, central and parietal sites (10-5 optode pairs) at 760 and 850 nm. Participants viewed positive and negative OASIS affective images. Raw intensity tables were converted to SNIRF without filtering or resampling.",
+  "description": "NERD is a multimodal dataset combining functional near-infrared spectroscopy (fNIRS), EEG and motion recordings collected while participants viewed positive and negative affective images from the OASIS picture set. This NEMAR copy contains 28 participants' continuous-wave fNIRS recordings (12 channels, 760/850 nm, Cortivision device) converted to BIDS-NIRS in SNIRF format. It is a conversion of the public OSF release.",
+  "methods_description": "fNIRS was recorded with a Cortivision device (12 channels, 760 and 850 nm, about 11.76 Hz) over frontal, central and parietal sites named by 10-5 optode pairs, while participants viewed OASIS positive and negative images. EEG was recorded with a Unicorn Hybrid Black system. Raw intensity tables were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,20 +31,18 @@
       "term": "EEG"
     },
     {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
       "term": "affective image viewing"
     },
     {
       "term": "OASIS image set"
     },
     {
-      "term": "Emotions",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "emotion"
     }
   ],
   "related_identifiers": [
@@ -78,19 +76,15 @@
     "1.59 GB (340 files)"
   ],
   "formats": [
-    ".csv",
     ".html",
-    ".jpg",
     ".json",
     ".md",
-    ".pdf",
     ".py",
-    ".rtf",
     ".sh",
     ".snirf",
     ".tsv",
     ".txt",
     ".yml"
   ],
-  "source_hash": "ea5df857b6861c7dff47c57275f030dc30c1ba148bf93bc27d2847a39384a79c"
+  "source_hash": "589de70a0c029e2bd516036c012d5d2e1189ac2a1482281bc09e510af167b56f"
 }
