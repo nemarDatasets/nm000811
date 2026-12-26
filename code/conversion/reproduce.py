@@ -20,6 +20,11 @@ def reroot(x):
     return x
 plan = reroot(plan); row = reroot(row)
 meas = reroot(json.load(open(os.path.join(a.inputs, 'census_measure.json'))))
+from pathlib import Path
+tables = sorted((Path(src) / 'fNIRS_CSV').glob('fnirs*.csv'))
+if len(tables) != 30:
+    raise SystemExit('Expected the 30 original fNIRS CSV exports in fNIRS_CSV')
+meas['recordings'] = [dict(format='generic:csv', path=str(t.relative_to(src)), size=t.stat().st_size) for t in tables]
 C.load_plan = lambda pid: plan
 C.load_row = lambda cid: row
 C.load_measure = lambda cid: meas

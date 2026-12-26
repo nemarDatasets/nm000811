@@ -4,11 +4,11 @@
 
 - Verdict: OK (28 of 28 recordings read).
 - raw: OK in 28 recordings; declared units channels.tsv {"n/a": 672}, SNIRF {"none": 672}; median channel SD 0.00145111
-- Sampling: sidecar SamplingFrequency {"11.7647": 1, "10.7527": 4, "13.8889": 1, "10.0": 1, "11.3636": 4, "11.1111": 1, "10.8696": 1, "11.236": 2, "10.5263": 1, "12.5": 2, "13.3333": 1, "10.989": 3, "12.6582": 1, "11.6279": 1, "11.9047": ; 0 recordings differ >1% from the SNIRF time vector; time unit {"s": 28}.
+- Sampling rates calculated from median intervals range from 10.0 to 13.8889 Hz.
 - Events: 0 events in 0 events.tsv; 0 after the end, 0 before the start; onset units suspect: {}.
 - Declared units are kept as released: a unit is only corrected when the source states it; otherwise "unit as released, not stated".
 
-## Channels (channels.json, recordings.tsv, PNG)
+## Channels (channels.json, recordings.tsv)
 
 - Channels per recording: {"24": 28}; subjects 28; recordings per subject {"1": 28}.
 - Sources used {"12": 28}, detectors used {"12": 28}, S-D pairs {"12": 28}, wavelengths {"760,850": 28}.

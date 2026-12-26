@@ -8,5 +8,6 @@
   "RecordingType": "continuous",
   "SamplingFrequencyNote": "SamplingFrequency is 1 / median sample interval: the time vector is not exactly regular; the exact sample times are in the SNIRF time array",
   "Manufacturer": "Cortivision",
-  "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
+  "SNIRFContainerNotes": "The 12 source and 12 detector indices encode the 12 pairs in CSV header order. The paper describes 12 sources and 10 detectors. Physical optode identities are unresolved and coordinates are NaN.",
+  "ManufacturersModelName": "PHOTON+"
 }

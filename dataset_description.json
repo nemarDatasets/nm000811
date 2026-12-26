@@ -15,14 +15,14 @@
   "ReferencesAndLinks": [
     "https://doi.org/10.17605/osf.io/d5yrf",
     "https://osf.io/d5yrf",
-    "https://doi.org/10.1007/978-981-96-5887-9_20"
+    "https://doi.org/10.24425/bpasts.2024.152605",
+    "https://doi.org/10.17605/OSF.IO/6PND7"
   ],
   "GeneratedBy": [
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "ca02b73ce3",
-      "CodeURL": "https://github.com/nemarDatasets/nm000811/tree/main/code",
-      "Description": "Conversion of the public release to BIDS-NIRS"
+      "Description": "Conversion of raw fNIRS intensity tables to BIDS-NIRS. See code/conversion for the archived converter."
     }
   ],
   "SourceDatasets": [
@@ -32,10 +32,10 @@
       "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite Luckiewicz, Adrian, Lysiak, Adam, Ruszczak, Bogdan, Pelc, Mariusz, Jaroslaw Zygarlicki, Kawala-Sterniuk, Aleksandra, Gorzelanczyk, Edward J.. \"\"NERD\" = \"Neuroimaging EEG and fNIRS Dataset\"\". https://osf.io/d5yrf, and this NEMAR deposit.",
-  "DatasetVersion": "1.0.13",
-  "Version": "1.0.13",
+  "HowToAcknowledge": "Please cite the NERD dataset (https://doi.org/10.17605/osf.io/d5yrf) and the OASIS stimulus set (https://doi.org/10.17605/OSF.IO/6PND7).",
+  "DatasetVersion": "1.0.14",
+  "Version": "1.0.14",
   "EthicsApprovals": [
-    "Bioethics Committee of the Nicolaus Copernicus University in Torun\u2013Collegium Medicum in Bydgoszcz, Poland (protocol no. KB 416/2008)"
+    "The research adhered to the principles outlined in the Declaration of Helsinki and obtained approval from the Bioethics Committee of the Nicolaus Copernicus University in Torun—Collegium Medicum in Bydgoszcz, Poland (protocol code no. KB 416/2008, dated September 17, 2008, valid until December 31, 2027)."
   ]
 }

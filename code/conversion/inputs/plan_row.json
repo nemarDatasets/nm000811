@@ -13,6 +13,6 @@
  "size_gb": "1.66",
  "n_files": "1293",
  "bids_compliant": "no",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/osf/d5yrf",
+ "local_path": "OSF_PROJECT_ROOT",
  "title": "\"NERD\" = \"Neuroimaging EEG and fNIRS Dataset\""
 }

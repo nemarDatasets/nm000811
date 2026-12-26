@@ -1,36 +1,31 @@
 {
- "reader": "table",
- "include_regex": "(^|/)fNIRS_CSV/fnirs\\d+_[0-9-]+\\.csv$",
- "exclude_regex": "fNIRS_CSV/fnirs(29|30)_",
- "subject_regex": "fnirs(\\d+)_[0-9-]+\\.csv$",
- "task": "oasisimages",
- "name": "NERD: Neuroimaging EEG and fNIRS Dataset (fNIRS part)",
- "table": {
-  "kind": "csv",
-  "sep": ",",
-  "header": true,
-  "time_col": "time",
-  "time_format": "%Y-%m-%d %H:%M:%S.%f",
-  "columns": "-(760|850)$",
-  "kind_map": {
-   "raw:760": "-760$",
-   "raw:850": "-850$"
+  "reader": "table",
+  "include_regex": "(^|/)fNIRS_CSV/fnirs\\d+_[0-9-]+\\.csv$",
+  "exclude_regex": "fNIRS_CSV/fnirs(29|30)_",
+  "subject_regex": "fnirs(\\d+)_[0-9-]+\\.csv$",
+  "task": "oasisimages",
+  "name": "NERD: Neuroimaging EEG and fNIRS Dataset (fNIRS part)",
+  "table": {
+    "kind": "csv",
+    "sep": ",",
+    "header": true,
+    "time_col": "time",
+    "time_format": "%Y-%m-%d %H:%M:%S.%f",
+    "columns": "-(760|850)$",
+    "kind_map": {
+      "raw:760": "-760$",
+      "raw:850": "-850$"
+    },
+    "kind_source": "header of every fNIRS_CSV/fnirs<k>_*.csv: 'time', 12 x '<a>-<b>-760', 12 x '<a>-<b>-850', then '<a>-<b>-HbO|HbR|HbT' for the same 12 channels (61 columns; local head read, lane 7 tables osf_d5yrf.md); the 760/850 columns are the raw light intensity per wavelength"
   },
-  "kind_source": "header of every fNIRS_CSV/fnirs<k>_*.csv: 'time', 12 x '<a>-<b>-760', 12 x '<a>-<b>-850', then '<a>-<b>-HbO|HbR|HbT' for the same 12 channels (61 columns; local head read, lane 7 tables osf_d5yrf.md); the 760/850 columns are the raw light intensity per wavelength"
- },
- "table_note": "csv per participant (fNIRS_CSV/fnirs<k>_<date-time>.csv): wall-clock time column (date + clock with ms, ~0.093 s steps; parsed to seconds from the first sample, clock values not written), raw intensity at 760 and 850 nm for 12 channels named by 10-5 optode pairs in column order F4-FFC4h, FC4-FFC4h, C4-FCC4h, CP4-CCP4h, P4-CPP4h, FCz-Cz, CPz-Pz, F3-FFC3h, FC3-FFC3h, C3-FCC3h, CP3-CCP3h, P3-CPP3h (channel k = S<k>_D<k>), plus device-derived HbO/HbR/HbT columns.",
- "events_note": "No events.tsv yet. The release's stimulus logs (fNIRS_stimuli_TXT/stimuli_fnirs<k>.txt: start, resting-state crosshair begin/end, questionnaire answers, fixation cross, black screen, OASIS image shown) carry date + clock time on the same date as the fNIRS file's own clock column and fall within the recordings, so they can be aligned by clock difference (assuming one computer clock, not stated in the release); they are not converted in this version.",
- "participants_note": [
-  "Participant sex is recorded in the release (line 'Gender: m|f' of fNIRS_stimuli_TXT/stimuli_fnirs<k>.txt) and is not yet carried into participants.tsv."
- ],
- "known_gaps": [
-  "fnirs29 and fnirs30 are not converted: their time column has whole-second resolution ('dd-Mon-yyyy hh:mm:ss', 10-12 rows per second share one value), so no time vector, and the rate is not stated anywhere in the release",
-  "device and sampling rate not stated in the release (no README or linked paper); the time vector is the file's own clock-time column",
-  "which label of each pair is the source and which the detector is not stated: source/detector indices are channel numbers 1-12 in header order (see table_note)",
-  "the device-derived HbO/HbR/HbT columns are not converted (raw 760/850 intensities only); signal unit not stated -> n/a",
-  "events: the stimulus logs fNIRS_stimuli_TXT/stimuli_fnirs<k>.txt share the fNIRS clock (same date, rows inside the recording) and could be aligned; not converted yet. For some participants the log continues 60-150 s past the end of the fNIRS file",
-  "participant sex is in the stimulus logs ('Gender:' line), not yet in participants.tsv",
-  "file names carry recording date-times; they are never copied (subject label = the fnirs<k> number); EEG_CSV not converted",
-  "task label 'oasisimages' from the release folder Images_OASI (OASIS picture set) and the stimuli logs; no task description in the release"
- ]
+  "table_note": "csv per participant (fNIRS_CSV/fnirs<k>_<date-time>.csv): wall-clock time column (date + clock with ms, ~0.093 s steps; parsed to seconds from the first sample, clock values not written), raw intensity at 760 and 850 nm for 12 channels named by 10-5 optode pairs in column order F4-FFC4h, FC4-FFC4h, C4-FCC4h, CP4-CCP4h, P4-CPP4h, FCz-Cz, CPz-Pz, F3-FFC3h, FC3-FFC3h, C3-FCC3h, CP3-CCP3h, P3-CPP3h (channel k = S<k>_D<k>), plus device-derived HbO/HbR/HbT columns.",
+  "events_note": "Stimulus logs omitted. A common clock is unverified and events were not converted.",
+  "participants_note": [
+    "Participant sex is recorded in the release (line 'Gender: m|f' of fNIRS_stimuli_TXT/stimuli_fnirs<k>.txt) and is not yet carried into participants.tsv."
+  ],
+  "known_gaps": [
+    "fnirs29 and fnirs30 are not converted: their time column has whole-second resolution ('dd-Mon-yyyy hh:mm:ss', 10-12 rows per second share one value), so no time vector, and the rate is not stated anywhere in the release",
+    "which label of each pair is the source and which the detector is not stated: source/detector indices are channel numbers 1-12 in header order (see table_note)",
+    "the device-derived HbO/HbR/HbT columns are not converted (raw 760/850 intensities only); signal unit not stated -> n/a"
+  ]
 }

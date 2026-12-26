@@ -1,4 +1,4 @@
-# fnirs-montage derivative of nm000811 (tier T7p: placements stated in the dataset's own text)
+# fnirs-montage derivative of NERD (tier T7p: placements stated in the dataset's own text)
 
 The recordings of this dataset carry no optode positions. This derivative (geomd0_v24, base commit `8969fd8474707fe996265919b2a58b0b37bda905`, refs/remotes/origin/main of the paper-lane clone) records the placements the dataset's own paper text, README, dataset_description.json and sourcedata documentation state, with the quoted line, file and line number as evidence. Raw files are not modified.
 

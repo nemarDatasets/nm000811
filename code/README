@@ -1,10 +1,5 @@
-# code/ of this NEMAR deposit
+# Conversion and quality checks
 
-- conversion/scripts/: the fnirs_bids converter exactly as it was at commit 7c18783a3b (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/osf_d5yrf.json when one was used).
-- conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).
-- conversion/run.sh: re-runs the conversion from sourcedata/osf_d5yrf/ into a new directory (python + requirements.txt).
-- pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.
-- review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.
-- qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv, PNG plots); see qc/README.
-- processing/: config.py (MNE-BIDS-Pipeline-style settings) + fnirs_pipeline.py: one-command processing into derivatives/.
-- summary.json: conversion summary written by the converter.
+The converter snapshot in conversion/scripts was adapted for portable paths and privacy. Set NERD_SOURCE to a separate local copy of the OSF project containing fNIRS_CSV. Run conversion/run.sh with the dataset root and a new output directory. The wrapper builds the file inventory in memory. Keep reconstructed outputs private until reviewed, since the original converter can generate mapping and review files.
+
+The pipeline scripts and review, paper_match and qc records document earlier conversion stages. Their inventories and findings refer to the revisions they assessed. See the top-level README.md for current scope, study citation and exclusions. Processing scripts describe optional analyses.

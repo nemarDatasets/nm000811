@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "\"NERD\" = \"Neuroimaging EEG and fNIRS Dataset\"",
-  "description": "NERD is a multimodal dataset combining functional near-infrared spectroscopy (fNIRS), EEG and motion recordings collected while participants viewed positive and negative affective images from the OASIS picture set. This NEMAR copy contains 28 participants' continuous-wave fNIRS recordings (12 channels, 760/850 nm, Cortivision device) converted to BIDS-NIRS in SNIRF format. It is a conversion of the public OSF release.",
-  "methods_description": "fNIRS was recorded with a Cortivision device (12 channels, 760 and 850 nm, about 11.76 Hz) over frontal, central and parietal sites named by 10-5 optode pairs, while participants viewed OASIS positive and negative images. EEG was recorded with a Unicorn Hybrid Black system. Raw intensity tables were converted to SNIRF without filtering or resampling.",
+  "description": "This fNIRS subset of NERD contains one continuous SNIRF recording for each of 28 of the 30 fNIRS participants viewing affective OASIS pictures. EEG, stimulus logs, questionnaires and original exports are excluded.",
+  "methods_description": "Cortivision PHOTON+ raw intensities were exported at 760 and 850 nm for 12 measurement pairs, giving 24 channels per recording. Irregular sample times are relative to the first sample. Median-interval rates range from 10.0 to 13.8889 Hz. The conversion did not filter or resample the signals.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,9 +28,6 @@
       "term": "fNIRS"
     },
     {
-      "term": "EEG"
-    },
-    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
@@ -52,19 +49,9 @@
       "relation_type": "IsDerivedFrom"
     },
     {
-      "identifier": "https://github.com/nemarDatasets/nm000811",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm000811",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.1007/978-981-96-5887-9_20",
+      "identifier": "10.24425/bpasts.2024.152605",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -73,7 +60,7 @@
     "nirs"
   ],
   "sizes": [
-    "1.59 GB (340 files)"
+    "70.9 MB (243 files)"
   ],
   "formats": [
     ".html",

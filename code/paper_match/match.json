@@ -1,8 +1,8 @@
 {
- "nm": "nm000811",
+ "nm": "dataset",
  "written_utc": "2026-11-08T15:36:15Z",
  "matched_against": {
-  "repo": "nemarDatasets/nm000811",
+  "repo": "nemarDatasets/dataset",
   "branch": "main",
   "sha": "2bac48cebb236036c51d51bf5e7ec7a091e7509f",
   "commit_date": "2026-11-05T15:59:28+00:00",
@@ -16,13 +16,13 @@
   "title": "\"NERD\" = \"Neuroimaging EEG and fNIRS Dataset\"",
   "source_kind": "repository record (DataCite / repository API + attached release documents)",
   "source_url": "https://api.datacite.org/dois/10.17605%2Fosf.io%2Fd5yrf",
-  "indexed_text": "text/nm000811__9.txt",
+  "indexed_text": "text/dataset__9.txt",
   "kind": "repository-record",
   "first_author": "Luckiewicz, Adrian",
   "year": 2024,
   "licence_of_this_copy": "https://creativecommons.org/licenses/by/4.0/legalcode",
-  "plain_text": "text/nm000811.txt",
-  "meta": "text/nm000811.meta.json"
+  "plain_text": "text/dataset.txt",
+  "meta": "text/dataset.meta.json"
  },
  "association": {
   "verdict": "no-paper",
@@ -33,7 +33,7 @@
     "deposit": "28 sub-* folders, 28 recordings",
     "quote": "30 fNIRS and 31 EEG - more will come.",
     "location": "record > OSF wiki Study description.",
-    "source": "https://api.datacite.org/dois/10.17605%2Fosf.io%2Fd5yrf [repository record (DataCite / repository API + attached release documents); paper doi:10.17605/osf.io/d5yrf; record > OSF wiki Study description., paragraph 18 of text/nm000811__9.txt]"
+    "source": "https://api.datacite.org/dois/10.17605%2Fosf.io%2Fd5yrf [repository record (DataCite / repository API + attached release documents); paper doi:10.17605/osf.io/d5yrf; record > OSF wiki Study description., paragraph 18 of text/dataset__9.txt]"
    },
    {
     "what": "task",
@@ -41,7 +41,7 @@
     "deposit": "TaskName oasisimages",
     "quote": "The subjects were seeing positive and negative images, while their brain reaction was recorded (fNIRS and EEG).",
     "location": "record > OSF wiki Study description.",
-    "source": "https://api.datacite.org/dois/10.17605%2Fosf.io%2Fd5yrf [repository record (DataCite / repository API + attached release documents); paper doi:10.17605/osf.io/d5yrf; record > OSF wiki Study description., paragraph 18 of text/nm000811__9.txt]"
+    "source": "https://api.datacite.org/dois/10.17605%2Fosf.io%2Fd5yrf [repository record (DataCite / repository API + attached release documents); paper doi:10.17605/osf.io/d5yrf; record > OSF wiki Study description., paragraph 18 of text/dataset__9.txt]"
    },
    {
     "what": "device",
@@ -49,7 +49,7 @@
     "deposit": "no Manufacturer in the sidecars; 12 sources, 12 detectors, 760/850 nm",
     "quote": "The data was recorded using Unicorn Hybrid Black (EEG) and Cortivision (fNIRS).",
     "location": "record > OSF wiki Study description.",
-    "source": "https://api.datacite.org/dois/10.17605%2Fosf.io%2Fd5yrf [repository record (DataCite / repository API + attached release documents); paper doi:10.17605/osf.io/d5yrf; record > OSF wiki Study description., paragraph 18 of text/nm000811__9.txt]"
+    "source": "https://api.datacite.org/dois/10.17605%2Fosf.io%2Fd5yrf [repository record (DataCite / repository API + attached release documents); paper doi:10.17605/osf.io/d5yrf; record > OSF wiki Study description., paragraph 18 of text/dataset__9.txt]"
    },
    {
     "what": "authors",
@@ -72,7 +72,7 @@
     "value": "Cortivision",
     "quote": "The data was recorded using Unicorn Hybrid Black (EEG) and Cortivision (fNIRS).",
     "location": "record > OSF wiki Study description.",
-    "source": "https://api.datacite.org/dois/10.17605%2Fosf.io%2Fd5yrf [repository record (DataCite / repository API + attached release documents); paper doi:10.17605/osf.io/d5yrf; record > OSF wiki Study description., paragraph 18 of text/nm000811__9.txt]"
+    "source": "https://api.datacite.org/dois/10.17605%2Fosf.io%2Fd5yrf [repository record (DataCite / repository API + attached release documents); paper doi:10.17605/osf.io/d5yrf; record > OSF wiki Study description., paragraph 18 of text/dataset__9.txt]"
    },
    "verdict": "fill"
   },
@@ -86,7 +86,7 @@
     "value": 30,
     "quote": "30 fNIRS and 31 EEG - more will come.",
     "location": "record > OSF wiki Study description.",
-    "source": "https://api.datacite.org/dois/10.17605%2Fosf.io%2Fd5yrf [repository record (DataCite / repository API + attached release documents); paper doi:10.17605/osf.io/d5yrf; record > OSF wiki Study description., paragraph 18 of text/nm000811__9.txt]"
+    "source": "https://api.datacite.org/dois/10.17605%2Fosf.io%2Fd5yrf [repository record (DataCite / repository API + attached release documents); paper doi:10.17605/osf.io/d5yrf; record > OSF wiki Study description., paragraph 18 of text/dataset__9.txt]"
    },
    "verdict": "disagree",
    "note": "the record states 30 fNIRS subjects; the release as converted holds 28 fNIRS recordings"

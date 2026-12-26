@@ -1,0 +1,35 @@
+# "NERD" = "Neuroimaging EEG and fNIRS Dataset"
+
+This BIDS release contains raw fNIRS light intensities for 28 of the 30 fNIRS participants in NERD. Each participant has one continuous SNIRF recording. The task label `oasisimages` denotes viewing affective pictures from the Open Affective Standardized Image Set (OASIS).
+
+## Source
+
+[OSF project](https://osf.io/d5yrf) · [Dataset DOI](https://doi.org/10.17605/osf.io/d5yrf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+Luckiewicz, Adrian; Lysiak, Adam; Ruszczak, Bogdan; Pelc, Mariusz; Jaroslaw Zygarlicki; Kawala-Sterniuk, Aleksandra; Gorzelanczyk, Edward J. (2024). Please also cite [OASIS](https://doi.org/10.17605/OSF.IO/6PND7), as requested by the creators.
+
+The source version in `dataset_description.json` refers to version 1 of the individual fNIRS CSV files in OSF storage. The project DOI covers the collection. The [study paper](https://doi.org/10.24425/bpasts.2024.152605) describes acquisition in section 2.1 and cites this dataset in reference 34.
+
+## Scope and timing
+
+The conversion retained 28 of 30 fNIRS exports. The remaining two have multiple samples per whole-second timestamp and lack the subsecond timing needed to reconstruct their sample times reliably. The 31 EEG exports, images, questionnaires, stimulus logs, original CSV files and device-derived haemoglobin concentrations are excluded from this tree.
+
+The SNIRF time vectors give seconds since each recording began. The 28 intervals from first to last sample total 8.1565 hours. Including one final sample interval per recording gives about 8.157 hours. Sampling is irregular. Sidecar rates of 10.0 to 13.8889 Hz are reciprocals of median sample intervals. The conversion preserved the intensity samples without resampling or filtering.
+
+## Channels and geometry
+
+The Cortivision PHOTON+ recorded 12 measurement pairs at 760 and 850 nm, giving 24 continuous-wave amplitude channels per file. The exports do not specify intensity units. The paper describes 12 light sources and 10 detectors. The conversion uses 12 source and 12 detector indices to represent the pairs in table order because the export does not distinguish source from detector in each pair. These indices cannot establish which detectors were shared. SNIRF positions are NaN. The montage derivative gives template landmarks only.
+
+## Privacy and events
+
+The current tree omits the original stimulus logs, including questionnaire responses and absolute times. The conversion inventory omits dated export filenames. SNIRF measurement date and time fields contain `unknown`. The source does not establish a shared clock between logs and recordings, and some logs extend beyond the signal. No event onsets were inferred. Earlier commits retain source references and should be treated as sensitive.
+
+## Ethics
+
+Section 2.1 of the [study paper](https://doi.org/10.24425/bpasts.2024.152605) states
+
+> The research adhered to the principles outlined in the Declaration of Helsinki and obtained approval from the Bioethics Committee of the Nicolaus Copernicus University in Torun—Collegium Medicum in Bydgoszcz, Poland (protocol code no. KB 416/2008, dated September 17, 2008, valid until December 31, 2027).
+
+## Quality checks
+
+The NeuralReport summary covers all 28 recordings. The earlier channel checks in `code/qc` flagged one recording as an outlier. All 28 recordings remain available for analysis.
