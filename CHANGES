@@ -5,18 +5,18 @@
 
   Earlier private revisions are listed below with their original labels and dates.
 
-1.0.15	2026-12-26
+  Former revision 1.0.15	2026-12-26
   - Clarified file layout and distinguished the stimulus citation from the sole source of recordings.
   - Retired obsolete comparison reports and the saved inventory. The converter discovers source tables at runtime.
   - Clarified historical documentation and replaced workspace paths.
 
-1.0.14	2026-12-26
+  Former revision 1.0.14	2026-12-26
   - Documented the 28-recording fNIRS subset, exclusions, relative timing and optode indexing.
   - Removed timestamped export names from conversion inputs. The current tree excludes stimulus logs and original exports.
   - Cited the ethics approval from section 2.1 of the study and clarified OSF file versions.
   - Updated device sidecars and participant documentation, sanitized code metadata and regenerated NeuralReport.
 
-1.0.13	2026-12-02
+  Former revision 1.0.13	2026-12-02
   - 2026-12-25 NEMAR admin edit: removed the original source directory (original source files); no recording, channel or event file changed.
   - Enrichment: Name 'NERD: Neuroimaging EEG and fNIRS Dataset (fNIRS part)' -> author title.
   - Enrichment: SourceDatasets DOI bare.
@@ -27,57 +27,57 @@
   - Enrichment: removed 3 doc/image files.
   - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
 
-1.0.12	2026-11-29
+  Former revision 1.0.12	2026-11-29
   - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history. No change description was removed.
   - The title at this revision was "NERD: Neuroimaging EEG and fNIRS Dataset (fNIRS part)" (since 2026-11-21); the earlier entries that give another Name describe names no longer in use. README title set to match.
   - Replaced an outdated restriction with the source terms in CHANGES.
   - Version and DatasetVersion in dataset_description.json set to 1.0.12.
   - No data file changed.
 
-1.0.11	2026-11-28
+  Former revision 1.0.11	2026-11-28
   - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
   - No data value was changed; README and *_nirs.json sidecars document the above.
 
-1.0.10	2026-11-18
+  Former revision 1.0.10	2026-11-18
   - Former source licence file: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
-1.0.9	2026-11-18
+  Former revision 1.0.9	2026-11-18
   - Version 1.0.9 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
 
-1.0.8	2026-11-18
+  Former revision 1.0.8	2026-11-18
   - README wording updated to reflect the redistribution rights granted by the source.
   - Updated GeneratedBy to describe the conversion.
 
-1.0.7	2026-11-17
+  Former revision 1.0.7	2026-11-17
   - Removed the outdated README note saying that original files are not included under the original source directory; signal data were not changed
 
-1.0.6	2026-11-14
+  Former revision 1.0.6	2026-11-14
   - The title at this revision became "fNIRS, EEG and motion during positive and negative OASIS affective image viewing (Luckiewicz et al. 2024)" (was "EEG and fNIRS neuroimaging recordings (Luckiewicz et al. 2024)"); README title updated to match
   - Moved the former participant mapping from review materials to the original source directory.
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
 
-1.0.5	2026-11-13
+  Former revision 1.0.5	2026-11-13
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
-1.0.4	2026-11-11
+  Former revision 1.0.4	2026-11-11
   - Montage enrichment (2026-11-11), additions only: nothing already in the deposit was changed.
   - derivatives/fnirs-montage/: fNIRS montage derivative added (6 text file(s), checked against its MANIFEST.sha256 and the montage QA).
   - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
 
-1.0.3	2026-11-08
-  - Paper/report match (Bruno 2026-11-08): historical comparison files (match.json: the facts-lane match made against commit 2bac48cebb23; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
+  Former revision 1.0.3	2026-11-08
+  - Paper/report match (2026-11-08): historical comparison files (match.json: the facts-lane match made against commit 2bac48cebb23; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
   - source documentation added: 10.17605_osf.io_d5yrf.txt, LICENSE.txt (CC-BY).
   - *_nirs.json: Manufacturer added to 28 sidecar files (descriptive fields stated by the repository record); no value from the data changed.
   - README Known issues: 1 disagreement(s) between the repository record and the data recorded; the data were kept.
 
-1.0.2	2026-11-05
+  Former revision 1.0.2	2026-11-05
   - the original source directory added: the original release files exactly as downloaded (478 files, 1,587,728,892 bytes; 815 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (former source readme).
   - code/ added: converter snapshot 7c18783a3b, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - code/qc/ added: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
   - The title at this revision became "EEG and fNIRS neuroimaging recordings (Luckiewicz et al. 2024)" (was "NERD: Neuroimaging EEG and fNIRS Dataset (fNIRS part)").
 
-1.0.1	2026-11-05
+  Former revision 1.0.1	2026-11-05
   - README: events note corrected (the stimulus logs do not all fall within the recordings: 3 start before, 9 end after the fNIRS samples; one-clock alignment not stated, so log events are not converted) and a Known issues section. Data unchanged.
 
   Former revision 1.0.0	2026-11-05
