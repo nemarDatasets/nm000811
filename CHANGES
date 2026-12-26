@@ -1,3 +1,6 @@
+1.0.2 2026-12-26
+	- Rebuilt all 28 SNIRF files with SubjectID matching BIDS sub-<label> (RC-16) and marked remaining sub-01 partial-flat channel(s) bad.
+
 1.0.1 2026-12-26
 	- Marked 5 flat/partial-flat/saturated channel(s) bad with status_description in *_channels.tsv and documented in README.md.
 
