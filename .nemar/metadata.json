@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "\"NERD\" = \"Neuroimaging EEG and fNIRS Dataset\"",
-  "description": "This fNIRS subset of NERD contains one continuous SNIRF recording for each of 28 of the 30 fNIRS participants viewing affective OASIS pictures. EEG, stimulus logs, questionnaires and original exports are excluded.",
-  "methods_description": "Cortivision PHOTON+ raw intensities were exported at 760 and 850 nm for 12 measurement pairs, giving 24 channels per recording. Irregular sample times are relative to the first sample. Median-interval rates range from 10.0 to 13.8889 Hz. The conversion did not filter or resample the signals.",
+  "description": "This BIDS release provides raw continuous-wave fNIRS light intensity recordings from 28 of the 30 fNIRS participants in the NERD (Neuroimaging EEG and fNIRS Dataset) collection. Participants viewed affective pictures from the Open Affective Standardized Image Set (OASIS) while 24 amplitude channels (12 source-detector pairs at 760 and 850 nm) were recorded. Data are converted to SNIRF with irregular sampling preserved and accompanied by montage and NeuralReport quality summaries.",
+  "methods_description": "fNIRS was recorded with a Cortivision PHOTON+ device using 12 measurement pairs at 760 and 850 nm, giving 24 continuous-wave amplitude channels per recording. Participants viewed OASIS affective images in one continuous session. Raw intensity tables were converted to SNIRF without resampling or filtering. Sampling was irregular, with rates of roughly 10 to 13.9 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,18 +28,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "functional near-infrared spectroscopy"
     },
     {
-      "term": "affective image viewing"
+      "term": "affective pictures"
     },
     {
-      "term": "OASIS image set"
+      "term": "OASIS"
     },
     {
       "term": "emotion"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -52,6 +53,16 @@
       "identifier": "10.24425/bpasts.2024.152605",
       "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000811",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000811",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -60,7 +71,7 @@
     "nirs"
   ],
   "sizes": [
-    "28 SNIRF recordings"
+    "154 MB (215 files)"
   ],
   "formats": [
     ".html",
@@ -73,5 +84,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "eb983f689aabeeec0bfa652700e27827bd741ac3466cb0669c9d927eda2db40b"
+  "source_hash": "6b9d6c45de2715e3f70e5759f44f5d4824b94e7821118680dbda0973c3df770a"
 }
