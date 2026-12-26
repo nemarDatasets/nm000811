@@ -16,6 +16,6 @@ fsaverage MRI (FreeSurfer surface RAS) coordinates in millimetres. fsaverage's t
 
 ## This dataset
 
-- Text files read: 6 (sourcedata/paper/10.17605_osf.io_d5yrf.txt, sourcedata/paper/LICENSE.txt, README, dataset_description.json, sourcedata/README, sourcedata/osf_d5yrf/Images_OASI/Images_important_info.rtf); unread: 0.
+- The original analysis read six text files including the earlier README, dataset description and source documentation.
 - Evidence rows: 24 ({'label:channel': 24}); distinct 10-05 names: C3, C4, CCP3h, CCP4h, CP3, CP4, CPP3h, CPP4h, CPz, Cz, F3, F4, FC3, FC4, FCC3h, FCC4h, FCz, FFC3h, FFC4h, P3, P4, Pz.
 - Explicitly numbered optodes: 0 sources, 0 detectors.

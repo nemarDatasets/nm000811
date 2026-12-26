@@ -15,8 +15,7 @@
   "ReferencesAndLinks": [
     "https://doi.org/10.17605/osf.io/d5yrf",
     "https://osf.io/d5yrf",
-    "https://doi.org/10.24425/bpasts.2024.152605",
-    "https://doi.org/10.17605/OSF.IO/6PND7"
+    "https://doi.org/10.24425/bpasts.2024.152605"
   ],
   "GeneratedBy": [
     {
@@ -32,9 +31,9 @@
       "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite the NERD dataset (https://doi.org/10.17605/osf.io/d5yrf) and the OASIS stimulus set (https://doi.org/10.17605/OSF.IO/6PND7).",
-  "DatasetVersion": "1.0.14",
-  "Version": "1.0.14",
+  "HowToAcknowledge": "Please cite the NERD dataset (https://doi.org/10.17605/osf.io/d5yrf) and the OASIS stimulus set (Kurdi, Lozano and Banaji, 2017).",
+  "DatasetVersion": "1.0.15",
+  "Version": "1.0.15",
   "EthicsApprovals": [
     "The research adhered to the principles outlined in the Declaration of Helsinki and obtained approval from the Bioethics Committee of the Nicolaus Copernicus University in Torun—Collegium Medicum in Bydgoszcz, Poland (protocol code no. KB 416/2008, dated September 17, 2008, valid until December 31, 2027)."
   ]

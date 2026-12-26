@@ -19,7 +19,7 @@ def reroot(x):
         return {k: reroot(v) for k, v in x.items()}
     return x
 plan = reroot(plan); row = reroot(row)
-meas = reroot(json.load(open(os.path.join(a.inputs, 'census_measure.json'))))
+meas = dict(cid=plan['cid'], target_dir=src, exts={'csv': 30})
 from pathlib import Path
 tables = sorted((Path(src) / 'fNIRS_CSV').glob('fnirs*.csv'))
 if len(tables) != 30:

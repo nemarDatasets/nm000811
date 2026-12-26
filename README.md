@@ -6,9 +6,13 @@ This BIDS release contains raw fNIRS light intensities for 28 of the 30 fNIRS pa
 
 [OSF project](https://osf.io/d5yrf) · [Dataset DOI](https://doi.org/10.17605/osf.io/d5yrf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-Luckiewicz, Adrian; Lysiak, Adam; Ruszczak, Bogdan; Pelc, Mariusz; Jaroslaw Zygarlicki; Kawala-Sterniuk, Aleksandra; Gorzelanczyk, Edward J. (2024). Please also cite [OASIS](https://doi.org/10.17605/OSF.IO/6PND7), as requested by the creators.
+Luckiewicz, Adrian; Lysiak, Adam; Ruszczak, Bogdan; Pelc, Mariusz; Jaroslaw Zygarlicki; Kawala-Sterniuk, Aleksandra; Gorzelanczyk, Edward J. (2024). Please also cite Kurdi, Lozano and Banaji, *Introducing the Open Affective Standardized Image Set (OASIS)*, Behavior Research Methods 49, 457–470 (2017), as requested by the creators.
 
 The source version in `dataset_description.json` refers to version 1 of the individual fNIRS CSV files in OSF storage. The project DOI covers the collection. The [study paper](https://doi.org/10.24425/bpasts.2024.152605) describes acquisition in section 2.1 and cites this dataset in reference 34.
+
+## File layout
+
+Each `sub-*/nirs/` directory contains one SNIRF recording, its JSON sidecar, channel and optode tables and coordinate metadata. The root participant table lists one label per recording. The `derivatives/` directory holds the montage and NeuralReport summaries.
 
 ## Scope and timing
 

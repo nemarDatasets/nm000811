@@ -2,4 +2,4 @@
 
 The converter snapshot in conversion/scripts was adapted for portable paths and privacy. Set NERD_SOURCE to a separate local copy of the OSF project containing fNIRS_CSV. Run conversion/run.sh with the dataset root and a new output directory. The wrapper builds the file inventory in memory. Keep reconstructed outputs private until reviewed, since the original converter can generate mapping and review files.
 
-The pipeline scripts and review, paper_match and qc records document earlier conversion stages. Their inventories and findings refer to the revisions they assessed. See the top-level README.md for current scope, study citation and exclusions. Processing scripts describe optional analyses.
+The pipeline scripts and review and qc records document earlier conversion stages. Their inventories and findings refer to the revisions they assessed. See the top-level README.md for current scope, study citation and exclusions. Processing scripts describe optional analyses.

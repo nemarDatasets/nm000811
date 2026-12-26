@@ -1,7 +1,7 @@
 # Review packet: osf_d5yrf
 
 - cid: osf:d5yrf | family: table | census format: generic:csv | device: unknown | licence: CC-BY-4.0 | census hours unknown | census participants unknown
-- BIDS tree: ./fnirs-bids-20261104/work/osf_d5yrf/bids
+- BIDS tree: .
 - converter snapshot: ./fnirs-bids-20261104/code/7c18783a3b/scripts/fnirs_bids (commit 7c18783a3b)
 - dataset config: ./fnirs-bids-20261104/code/7c18783a3b/scripts/fnirs_bids/configs/osf_d5yrf.json
 
