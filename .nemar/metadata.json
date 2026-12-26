@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "\"NERD\" = \"Neuroimaging EEG and fNIRS Dataset\"",
-  "description": "The Neuroimaging EEG and fNIRS Dataset (NERD) contains continuous-wave fNIRS recordings from participants viewing affective pictures from the Open Affective Standardized Image Set (OASIS). This BIDS release provides raw light intensities at 760 and 850 nm for 28 of the 30 fNIRS participants, recorded with a Cortivision PHOTON+ device with 12 measurement pairs. Each participant has one SNIRF recording with channel and optode tables, plus montage and quality-report derivatives.",
-  "methods_description": "fNIRS data were acquired with a Cortivision PHOTON+ system, using 12 measurement pairs at 760 and 850 nm (24 continuous-wave amplitude channels) while participants viewed OASIS affective images. Sampling was irregular, at roughly 10 to 13.9 Hz. Raw intensity tables were converted to BIDS-NIRS (SNIRF) without resampling or filtering.",
+  "description": "The Neuroimaging EEG and fNIRS Dataset (NERD) provides raw continuous-wave fNIRS light intensity recordings from 28 of 30 participants who viewed affective pictures from the Open Affective Standardized Image Set (OASIS). Data were recorded with a Cortivision PHOTON+ device using 12 measurement pairs at 760 and 850 nm. The BIDS release includes SNIRF recordings, channel and optode tables, a template montage, and quality-control summaries.",
+  "methods_description": "fNIRS was recorded with a Cortivision PHOTON+ system with 12 measurement pairs at 760 and 850 nm (24 continuous-wave amplitude channels per recording). Participants viewed OASIS affective images in one continuous recording each. Sampling was irregular, at roughly 10 to 13.9 Hz. Raw intensities were converted to SNIRF without resampling or filtering.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,21 +28,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "EEG"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "affective pictures"
     },
     {
-      "term": "OASIS"
+      "term": "OASIS image set"
     },
     {
       "term": "emotion"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -86,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "15925715a0068acdbbae5f05ba65ab0ac69f117a1ffc3afd1addc1752941e8e9"
+  "source_hash": "e5810a40ad61599ad655df4eb6a1a5effa8b3c822e7ec43e25dafc290d71073c"
 }
