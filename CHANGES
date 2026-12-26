@@ -1,5 +1,5 @@
 1.0.0	2026-12-26
-  - Set the release metadata to 1.0.0 and replaced the prefaced licence with the official Creative Commons CC-BY-4.0 legal code (no added notice).
+  - Set the release metadata to 1.0.0 and replaced the prefaced licence with the CC-BY-4.0 text from the SPDX License List.
   - Identified the two omitted fNIRS exports and clarified which sensitive material remains in earlier commits.
   - Refreshed NeuralReport for all 28 recordings. The recordings are unchanged.
 
