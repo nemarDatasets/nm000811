@@ -16,7 +16,7 @@ Each `sub-*/nirs/` directory contains one SNIRF recording, its JSON sidecar, cha
 
 ## Scope and timing
 
-The conversion retained 28 of 30 fNIRS exports. The remaining two have multiple samples per whole-second timestamp and lack the subsecond timing needed to reconstruct their sample times reliably. The 31 EEG exports, images, questionnaires, stimulus logs, original CSV files and device-derived haemoglobin concentrations are excluded from this tree.
+The conversion retained 28 of 30 fNIRS exports. The two omitted exports (fnirs29 and fnirs30) have multiple samples per whole-second timestamp and lack the subsecond timing needed to reconstruct their sample times reliably. The 31 EEG exports, images, questionnaires, stimulus logs, original CSV files and device-derived haemoglobin concentrations are excluded from this tree.
 
 The SNIRF time vectors give seconds since each recording began. The 28 intervals from first to last sample total 8.1565 hours. Including one final sample interval per recording gives about 8.157 hours. Sampling is irregular. Sidecar rates of 10.0 to 13.8889 Hz are reciprocals of median sample intervals. The conversion preserved the intensity samples without resampling or filtering.
 
@@ -26,7 +26,7 @@ The Cortivision PHOTON+ recorded 12 measurement pairs at 760 and 850 nm, giving 
 
 ## Privacy and events
 
-The current tree omits the original stimulus logs, including questionnaire responses and absolute times. The conversion inventory omits dated export filenames. SNIRF measurement date and time fields contain `unknown`. The source does not establish a shared clock between logs and recordings, and some logs extend beyond the signal. No event onsets were inferred. Earlier commits retain source references and should be treated as sensitive.
+The current tree omits the original stimulus logs, including questionnaire responses and absolute times. The conversion inventory omits dated export filenames. SNIRF measurement date and time fields contain `unknown`. The source does not establish a shared clock between logs and recordings, and some logs extend beyond the signal. No event onsets were inferred. Earlier commits contain a participant mapping table and references to timestamped exports and stimulus logs. Treat that history as sensitive.
 
 ## Ethics
 
@@ -36,4 +36,4 @@ Section 2.1 of the [study paper](https://doi.org/10.24425/bpasts.2024.152605) st
 
 ## Quality checks
 
-The NeuralReport summary covers all 28 recordings. The earlier channel checks in `code/qc` flagged one recording as an outlier. All 28 recordings remain available for analysis.
+NeuralReport loaded all 28 recordings for the quality summary. The light-tier validation in the HTML report uses the first three participants. The earlier channel checks in `code/qc` flagged one recording as an outlier. All 28 recordings remain available for analysis.
