@@ -1,3 +1,6 @@
+1.0.1 2026-12-26
+	- Marked 5 flat/partial-flat/saturated channel(s) bad with status_description in *_channels.tsv and documented in README.md.
+
 1.0.0	2026-12-26
   - Set the release metadata to 1.0.0 and replaced the prefaced licence with the CC-BY-4.0 text from the SPDX License List.
   - Identified the two omitted fNIRS exports and clarified which sensitive material remains in earlier commits.

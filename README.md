@@ -37,3 +37,12 @@ Section 2.1 of the [study paper](https://doi.org/10.24425/bpasts.2024.152605) st
 ## Quality checks
 
 NeuralReport loaded all 28 recordings for the quality summary. The light-tier validation in the HTML report uses the first three participants. The earlier channel checks in `code/qc` flagged one recording as an outlier. All 28 recordings remain available for analysis.
+
+## Channel Quality Notes
+
+5 flat, partial-flat, or saturated-ceiling channels were marked `status="bad"` with `status_description` in their respective `*_channels.tsv` tables:
+- `sub-02/nirs/sub-02_task-oasisimages_channels.tsv#13(S1_D1 850): constant/flat signal (val=1)`
+- `sub-10/nirs/sub-10_task-oasisimages_channels.tsv#8(S8_D8 760): constant/flat signal (val=1)`
+- `sub-10/nirs/sub-10_task-oasisimages_channels.tsv#13(S1_D1 850): constant/flat signal (val=1)`
+- `sub-10/nirs/sub-10_task-oasisimages_channels.tsv#20(S8_D8 850): constant/flat signal (val=1)`
+- `sub-22/nirs/sub-22_task-oasisimages_channels.tsv#20(S8_D8 850): constant/flat signal (val=1)`
