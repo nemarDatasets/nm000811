@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "\"NERD\" = \"Neuroimaging EEG and fNIRS Dataset\"",
-  "description": "This BIDS release provides raw continuous-wave fNIRS light intensity recordings from 28 of the 30 fNIRS participants in the NERD (Neuroimaging EEG and fNIRS Dataset) collection. Participants viewed affective pictures from the Open Affective Standardized Image Set (OASIS) while 24 amplitude channels (12 source-detector pairs at 760 and 850 nm) were recorded. Data are converted to SNIRF with irregular sampling preserved and accompanied by montage and NeuralReport quality summaries.",
-  "methods_description": "fNIRS was recorded with a Cortivision PHOTON+ device using 12 measurement pairs at 760 and 850 nm, giving 24 continuous-wave amplitude channels per recording. Participants viewed OASIS affective images in one continuous session. Raw intensity tables were converted to SNIRF without resampling or filtering. Sampling was irregular, with rates of roughly 10 to 13.9 Hz.",
+  "description": "The Neuroimaging EEG and fNIRS Dataset (NERD) contains continuous-wave fNIRS recordings from participants viewing affective pictures from the Open Affective Standardized Image Set (OASIS). This BIDS release provides raw light intensities at 760 and 850 nm for 28 of the 30 fNIRS participants, recorded with a Cortivision PHOTON+ device with 12 measurement pairs. Each participant has one SNIRF recording with channel and optode tables, plus montage and quality-report derivatives.",
+  "methods_description": "fNIRS data were acquired with a Cortivision PHOTON+ system, using 12 measurement pairs at 760 and 850 nm (24 continuous-wave amplitude channels) while participants viewed OASIS affective images. Sampling was irregular, at roughly 10 to 13.9 Hz. Raw intensity tables were converted to BIDS-NIRS (SNIRF) without resampling or filtering.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,7 +28,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "functional near-infrared spectroscopy"
+      "term": "EEG"
     },
     {
       "term": "affective pictures"
@@ -40,7 +40,9 @@
       "term": "emotion"
     },
     {
-      "term": "SNIRF"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -52,7 +54,7 @@
     {
       "identifier": "10.24425/bpasts.2024.152605",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000811",
@@ -84,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "6b9d6c45de2715e3f70e5759f44f5d4824b94e7821118680dbda0973c3df770a"
+  "source_hash": "15925715a0068acdbbae5f05ba65ab0ac69f117a1ffc3afd1addc1752941e8e9"
 }
