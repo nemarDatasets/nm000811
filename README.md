@@ -18,7 +18,7 @@ Each `sub-*/nirs/` directory contains one SNIRF recording, its JSON sidecar, cha
 
 The conversion retained 28 of 30 fNIRS exports. The two omitted exports (fnirs29 and fnirs30) have multiple samples per whole-second timestamp and lack the subsecond timing needed to reconstruct their sample times reliably. The 31 EEG exports, images, questionnaires, stimulus logs, original CSV files and device-derived haemoglobin concentrations are excluded from this tree.
 
-The SNIRF time vectors give seconds since each recording began. The 28 intervals from first to last sample total 8.1565 hours. Including one final sample interval per recording gives about 8.157 hours. Sampling is irregular. Sidecar rates of 10.0 to 13.8889 Hz are reciprocals of median sample intervals. The conversion preserved the intensity samples without resampling or filtering.
+The SNIRF time vectors give seconds since each recording began. The 28 intervals from first to last sample total 8.1565 hours. Including one final sample interval per recording gives about 8.157 hours. Sampling is irregular. Sidecar rates of 10.0 to 12.5 Hz are reciprocals of median sample intervals. The conversion preserved the intensity samples without resampling or filtering.
 
 ## Channels and geometry
 
@@ -26,7 +26,7 @@ The Cortivision PHOTON+ recorded 12 measurement pairs at 760 and 850 nm, giving 
 
 ## Privacy and events
 
-The current tree omits the original stimulus logs, including questionnaire responses and absolute times. The conversion inventory omits dated export filenames. SNIRF measurement date and time fields contain `unknown`. The source does not establish a shared clock between logs and recordings, and some logs extend beyond the signal. No event onsets were inferred. Earlier commits contain a participant mapping table and references to timestamped exports and stimulus logs. Treat that history as sensitive.
+The current tree omits the original stimulus logs, including questionnaire responses and absolute times. The conversion inventory omits dated export filenames. SNIRF measurement date and time fields contain `1985-01-01` / `00:00:00`. The source does not establish a shared clock between logs and recordings, and some logs extend beyond the signal. No event onsets were inferred. Earlier commits contain a participant mapping table and references to timestamped exports and stimulus logs. Treat that history as sensitive.
 
 ## Ethics
 
@@ -40,7 +40,8 @@ NeuralReport loaded all 28 recordings for the quality summary. The light-tier va
 
 ## Channel Quality Notes
 
-5 flat, partial-flat, or saturated-ceiling channels were marked `status="bad"` with `status_description` in their respective `*_channels.tsv` tables:
+6 flat, partial-flat, or saturated-ceiling channels were marked `status="bad"` with `status_description` in their respective `*_channels.tsv` tables:
+- `sub-01/nirs/sub-01_task-oasisimages_channels.tsv#20(S8_D8 850): partial-flat signal (zero_diff_frac=0.36)`
 - `sub-02/nirs/sub-02_task-oasisimages_channels.tsv#13(S1_D1 850): constant/flat signal (val=1)`
 - `sub-10/nirs/sub-10_task-oasisimages_channels.tsv#8(S8_D8 760): constant/flat signal (val=1)`
 - `sub-10/nirs/sub-10_task-oasisimages_channels.tsv#13(S1_D1 850): constant/flat signal (val=1)`

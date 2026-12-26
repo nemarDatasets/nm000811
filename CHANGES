@@ -1,3 +1,6 @@
+1.0.3 2026-12-26
+	- Reconciled README.md with CHANGES and rebuilt SNIRFs: listed all 6 bad channels (including sub-01 #20), updated placeholder date/time to 1985-01-01/00:00:00, and corrected upper sampling rate to 12.5 Hz.
+
 1.0.2 2026-12-26
 	- Rebuilt all 28 SNIRF files with SubjectID matching BIDS sub-<label> (RC-16) and marked remaining sub-01 partial-flat channel(s) bad.
 
