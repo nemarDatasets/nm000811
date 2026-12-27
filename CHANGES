@@ -1,3 +1,5 @@
+1.0.6	2026-12-27
+	- Aligned CHANGES 1.0.0 wording with README.md regarding omitted stimulus logs and dated export filenames.
 1.0.5	2026-12-27
 	- Updated title to '"NERD" = "Neuroimaging EEG and fNIRS Dataset" (fNIRS subset: affective picture viewing)' across dataset_description.json, .nemar/metadata.json, and README H1.
 	- Softened git-history wording and added a concise Procedure Summary section in README.md.
@@ -14,7 +16,7 @@
 
 1.0.0	2026-12-26
   - Set the release metadata to 1.0.0 and replaced the prefaced licence with the CC-BY-4.0 text from the SPDX License List.
-  - Identified the two omitted fNIRS exports and clarified which sensitive material remains in earlier commits.
+	- Current tree omits original stimulus logs, questionnaire responses, and dated export filenames.
   - Refreshed NeuralReport for all 28 recordings. The recordings are unchanged.
 
   Earlier private revisions are listed below with their original labels and dates.
