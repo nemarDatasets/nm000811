@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "\"NERD\" = \"Neuroimaging EEG and fNIRS Dataset\" (fNIRS subset: affective picture viewing)",
-  "description": "A BIDS-formatted subset of the Neuroimaging EEG and fNIRS Dataset (NERD) containing raw continuous-wave fNIRS light intensities from 28 of 30 participants. Recordings were made with a Cortivision PHOTON+ device (760 and 850 nm) while participants viewed affective pictures from the Open Affective Standardized Image Set (OASIS). Each participant has one continuous SNIRF recording with channel, optode and coordinate metadata, plus quality-control summaries.",
-  "methods_description": "fNIRS data were acquired with a Cortivision PHOTON+ system with 12 measurement pairs at 760 and 850 nm (24 continuous-wave amplitude channels) at irregular sampling rates of roughly 10 to 12.5 Hz. Participants viewed OASIS affective images. Raw intensity tables were converted to SNIRF/BIDS-NIRS without resampling or filtering.",
+  "description": "This dataset provides raw continuous-wave fNIRS light intensity recordings from 28 of the 30 fNIRS participants in the NERD (Neuroimaging EEG and fNIRS Dataset) collection. Participants viewed affective pictures from the Open Affective Standardized Image Set (OASIS) while data were recorded with a Cortivision PHOTON+ device. The recordings are converted to BIDS-NIRS (SNIRF) without resampling or filtering. Event onsets are not included, and quality annotations and a montage derivative are provided.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a Cortivision PHOTON+ using 12 measurement pairs at 760 and 850 nm (24 channels per recording) while participants viewed OASIS affective pictures. Sampling was irregular, with effective rates of about 10 to 12.5 Hz. Raw intensity tables were converted to SNIRF with no resampling or filtering.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,16 +33,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "affective pictures"
+      "term": "affective picture viewing"
     },
     {
-      "term": "OASIS"
-    },
-    {
-      "term": "SNIRF"
+      "term": "OASIS image set"
     },
     {
       "term": "emotion"
+    },
+    {
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -54,7 +54,7 @@
     {
       "identifier": "10.24425/bpasts.2024.152605",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000811",
@@ -86,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "048934fb486a542b8d9bb354d6330897ff7a112784fe4850e3fe8ddf0cdb7df1"
+  "source_hash": "2ea9f3a0df9426e5cf8418cfdcf8a65d0703453958a00046de784eff211f42b8"
 }
