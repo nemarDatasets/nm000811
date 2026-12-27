@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "\"NERD\" = \"Neuroimaging EEG and fNIRS Dataset\"",
+  "title": "\"NERD\" = \"Neuroimaging EEG and fNIRS Dataset\" (fNIRS subset)",
   "description": "The Neuroimaging EEG and fNIRS Dataset (NERD) contains raw continuous-wave fNIRS light intensity recordings from 28 of 30 participants who viewed affective pictures from the Open Affective Standardized Image Set (OASIS). Recordings were made with a Cortivision PHOTON+ device at 760 and 850 nm using 12 measurement pairs, and are provided in BIDS-NIRS format as SNIRF files with channel, optode, and quality annotations. The release preserves the intensity samples without resampling or filtering and omits stimulus logs and event onsets.",
   "methods_description": "fNIRS data were recorded with a Cortivision PHOTON+ device, with 12 measurement pairs at 760 and 850 nm giving 24 continuous-wave amplitude channels per participant. Participants viewed affective pictures from OASIS in one continuous recording each, with irregular sampling at about 10 to 12.5 Hz. Raw intensity tables were converted to SNIRF without resampling or filtering.",
   "license": "CC-BY-4.0",
