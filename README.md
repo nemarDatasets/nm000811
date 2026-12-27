@@ -1,4 +1,4 @@
-# "NERD" = "Neuroimaging EEG and fNIRS Dataset" (fNIRS subset)
+# "NERD" = "Neuroimaging EEG and fNIRS Dataset" (fNIRS subset: affective picture viewing)
 
 This BIDS release contains raw fNIRS light intensities for 28 of the 30 fNIRS participants in NERD. Each participant has one continuous SNIRF recording. The task label `oasisimages` denotes viewing affective pictures from the Open Affective Standardized Image Set (OASIS).
 
@@ -26,7 +26,7 @@ The Cortivision PHOTON+ recorded 12 measurement pairs at 760 and 850 nm, giving 
 
 ## Privacy and events
 
-The current tree omits the original stimulus logs, including questionnaire responses and absolute times. The conversion inventory omits dated export filenames. SNIRF measurement date and time fields contain `1985-01-01` / `00:00:00`. The source does not establish a shared clock between logs and recordings, and some logs extend beyond the signal. No event onsets were inferred. Earlier commits contain a participant mapping table and references to timestamped exports and stimulus logs. Treat that history as sensitive.
+The current tree omits the original stimulus logs, including questionnaire responses and absolute times. The conversion inventory omits dated export filenames. SNIRF measurement date and time fields contain `1985-01-01` / `00:00:00`. The source does not establish a shared clock between logs and recordings, and some logs extend beyond the signal. No event onsets were inferred. For public distribution, the current tree omits original stimulus logs, questionnaire responses, and dated export filenames.
 
 ## Ethics
 
@@ -47,3 +47,7 @@ NeuralReport loaded all 28 recordings for the quality summary. The light-tier va
 - `sub-10/nirs/sub-10_task-oasisimages_channels.tsv#13(S1_D1 850): constant/flat signal (val=1)`
 - `sub-10/nirs/sub-10_task-oasisimages_channels.tsv#20(S8_D8 850): constant/flat signal (val=1)`
 - `sub-22/nirs/sub-22_task-oasisimages_channels.tsv#20(S8_D8 850): constant/flat signal (val=1)`
+
+## Procedure Summary
+
+Participants viewed affective pictures from the Open Affective Standardized Image Set (OASIS) while continuous fNIRS light intensities were recorded. Each of the 28 included participants has one continuous SNIRF recording; event onsets are not inferred in this release because source logs do not share a verified clock with the recordings.

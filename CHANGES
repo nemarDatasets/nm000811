@@ -1,3 +1,6 @@
+1.0.5	2026-12-27
+	- Updated title to '"NERD" = "Neuroimaging EEG and fNIRS Dataset" (fNIRS subset: affective picture viewing)' across dataset_description.json, .nemar/metadata.json, and README H1.
+	- Softened git-history wording and added a concise Procedure Summary section in README.md.
 1.0.4	2026-12-27
 	- Clarified dataset title to ""NERD" = "Neuroimaging EEG and fNIRS Dataset" (fNIRS subset)" (dataset contains only fNIRS recordings).
 1.0.3 2026-12-26
