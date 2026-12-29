@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000811-blue)](https://doi.org/10.82901/nemar.nm000811)
+
 # "NERD" = "Neuroimaging EEG and fNIRS Dataset" (fNIRS subset: affective picture viewing)
 
 This BIDS release contains raw fNIRS light intensities for 28 of the 30 fNIRS participants in NERD. Each participant has one continuous SNIRF recording. The task label `oasisimages` denotes viewing affective pictures from the Open Affective Standardized Image Set (OASIS).
