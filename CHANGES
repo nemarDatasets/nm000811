@@ -1,101 +1,37 @@
 1.0.6	2026-12-27
-	- Aligned CHANGES 1.0.0 wording with README.md regarding omitted stimulus logs and dated export filenames.
+  - This history shortened (2026-12-29). Wording on omitted stimulus logs aligned with README.md.
+
 1.0.5	2026-12-27
-	- Updated title to '"NERD" = "Neuroimaging EEG and fNIRS Dataset" (fNIRS subset: affective picture viewing)' across dataset_description.json, .nemar/metadata.json, and README H1.
-	- Softened git-history wording and added a concise Procedure Summary section in README.md.
+  - Title set to '"NERD" = "Neuroimaging EEG and fNIRS Dataset" (fNIRS subset: affective picture viewing)'. README: summary of the procedure.
+
 1.0.4	2026-12-27
-	- Clarified dataset title to ""NERD" = "Neuroimaging EEG and fNIRS Dataset" (fNIRS subset)" (dataset contains only fNIRS recordings).
-1.0.3 2026-12-26
-	- Reconciled README.md with CHANGES and rebuilt SNIRFs: listed all 6 bad channels (including sub-01 #20), updated placeholder date/time to 1985-01-01/00:00:00, and corrected upper sampling rate to 12.5 Hz.
+  - Title states that the dataset contains only fNIRS recordings.
 
-1.0.2 2026-12-26
-	- Rebuilt all 28 SNIRF files with SubjectID matching BIDS sub-<label> (RC-16) and marked remaining sub-01 partial-flat channel(s) bad.
+1.0.3	2026-12-26
+  - README: all 6 bad channels listed (including sub-01 #20), placeholder date and time, upper sampling rate corrected to 12.5 Hz.
 
-1.0.1 2026-12-26
-	- Marked 5 flat/partial-flat/saturated channel(s) bad with status_description in *_channels.tsv and documented in README.md.
+1.0.2	2026-12-26
+  - Rebuilt all 28 SNIRF files; SubjectID equals the BIDS label. Marked the remaining partly flat channel of sub-01 bad.
+
+1.0.1	2026-12-26
+  - Marked 5 flat, partly flat or saturated channels bad, with the reason in *_channels.tsv; README describes them.
 
 1.0.0	2026-12-26
-  - Set the release metadata to 1.0.0 and replaced the prefaced licence with the CC-BY-4.0 text from the SPDX License List.
-	- Current tree omits original stimulus logs, questionnaire responses, and dated export filenames.
-  - Refreshed NeuralReport for all 28 recordings. The recordings are unchanged.
-
-  Earlier private revisions are listed below with their original labels and dates.
-
-  Former revision 1.0.15	2026-12-26
-  - Clarified file layout and distinguished the stimulus citation from the sole source of recordings.
-  - Retired obsolete comparison reports and the saved inventory. The converter discovers source tables at runtime.
-  - Clarified historical documentation and replaced workspace paths.
-
-  Former revision 1.0.14	2026-12-26
-  - Documented the 28-recording fNIRS subset, exclusions, relative timing and optode indexing.
-  - Removed timestamped export names from conversion inputs. The current tree excludes stimulus logs and original exports.
-  - Cited the ethics approval from section 2.1 of the study and clarified OSF file versions.
-  - Updated device sidecars and participant documentation, sanitized code metadata and regenerated NeuralReport.
-
-  Former revision 1.0.13	2026-12-02
-  - 2026-12-25 NEMAR admin edit: removed the original source directory (original source files); no recording, channel or event file changed.
-  - Enrichment: Name 'NERD: Neuroimaging EEG and fNIRS Dataset (fNIRS part)' -> author title.
-  - Enrichment: SourceDatasets DOI bare.
-  - Enrichment: HowToAcknowledge citation.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Enrichment: removed 3 doc/image files.
-  - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
-
-  Former revision 1.0.12	2026-11-29
-  - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history. No change description was removed.
-  - The title at this revision was "NERD: Neuroimaging EEG and fNIRS Dataset (fNIRS part)" (since 2026-11-21); the earlier entries that give another Name describe names no longer in use. README title set to match.
-  - Replaced an outdated restriction with the source terms in CHANGES.
-  - Version and DatasetVersion in dataset_description.json set to 1.0.12.
-  - No data file changed.
-
-  Former revision 1.0.11	2026-11-28
-  - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
-  - No data value was changed; README and *_nirs.json sidecars document the above.
-
-  Former revision 1.0.10	2026-11-18
-  - Former source licence file: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
-
-  Former revision 1.0.9	2026-11-18
-  - Version 1.0.9 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
-
-  Former revision 1.0.8	2026-11-18
-  - README wording updated to reflect the redistribution rights granted by the source.
-  - Updated GeneratedBy to describe the conversion.
-
-  Former revision 1.0.7	2026-11-17
-  - Removed the outdated README note saying that original files are not included under the original source directory; signal data were not changed
-
-  Former revision 1.0.6	2026-11-14
-  - The title at this revision became "fNIRS, EEG and motion during positive and negative OASIS affective image viewing (Luckiewicz et al. 2024)" (was "EEG and fNIRS neuroimaging recordings (Luckiewicz et al. 2024)"); README title updated to match
-  - Moved the former participant mapping from review materials to the original source directory.
-  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
-
-  Former revision 1.0.5	2026-11-13
-  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
-
-  Former revision 1.0.4	2026-11-11
-  - Montage enrichment (2026-11-11), additions only: nothing already in the deposit was changed.
-  - derivatives/fnirs-montage/: fNIRS montage derivative added (6 text file(s), checked against its MANIFEST.sha256 and the montage QA).
-  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
-
-  Former revision 1.0.3	2026-11-08
-  - Paper/report match (2026-11-08): historical comparison files (match.json: the facts-lane match made against commit 2bac48cebb23; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
-  - source documentation added: 10.17605_osf.io_d5yrf.txt, LICENSE.txt (CC-BY).
-  - *_nirs.json: Manufacturer added to 28 sidecar files (descriptive fields stated by the repository record); no value from the data changed.
-  - README Known issues: 1 disagreement(s) between the repository record and the data recorded; the data were kept.
-
-  Former revision 1.0.2	2026-11-05
-  - the original source directory added: the original release files exactly as downloaded (478 files, 1,587,728,892 bytes; 815 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (former source readme).
-  - code/ added: converter snapshot 7c18783a3b, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - code/qc/ added: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
-  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
-  - The title at this revision became "EEG and fNIRS neuroimaging recordings (Luckiewicz et al. 2024)" (was "NERD: Neuroimaging EEG and fNIRS Dataset (fNIRS part)").
-
-  Former revision 1.0.1	2026-11-05
-  - README: events note corrected (the stimulus logs do not all fall within the recordings: 3 start before, 9 end after the fNIRS samples; one-clock alignment not stated, so log events are not converted) and a Known issues section. Data unchanged.
-
-  Former revision 1.0.0	2026-11-05
-  - Initial NEMAR deposit: BIDS-NIRS conversion of the public source release.
-  - Privacy correction: identifying values masked in 5 file(s).
+  - First release: 28 recordings. CC-BY-4.0 text. Stimulus logs and questionnaire responses are not included. NeuralReport refreshed. Recordings unchanged.
+  - The entries below keep the numbers and dates of earlier private revisions.
+  - Revision 1.0.15 (2026-12-26). File layout clarified; the converter finds the source tables at runtime.
+  - Revision 1.0.14 (2026-12-26). Subset of 28 recordings, exclusions, relative timing and optode indexing documented. Ethics approval cited from section 2.1 of the study. Device sidecars updated.
+  - Revision 1.0.13 (2026-12-02). 2026-12-25 NEMAR admin edit: removed the original source files; no recording, channel or event file changed. README: citation, licence, ethics and at-a-glance sections.
+  - Revision 1.0.12 (2026-11-29). CHANGES in the BIDS layout; title updated. No data file changed.
+  - Revision 1.0.11 (2026-11-28). Unknown optode positions stored as NaN instead of placeholder numbers. No data value was changed.
+  - Revision 1.0.10 (2026-11-18). Source licence note corrected.
+  - Revision 1.0.9 (2026-11-18). Root LICENSE added (CC-BY-4.0).
+  - Revision 1.0.8 (2026-11-18). README and GeneratedBy wording.
+  - Revision 1.0.7 (2026-11-17). Outdated README note removed; signal data unchanged.
+  - Revision 1.0.6 (2026-11-14). Title updated; GeneratedBy CodeURL points to code/.
+  - Revision 1.0.5 (2026-11-13). Paper-match notes reworded; no value changed.
+  - Revision 1.0.4 (2026-11-11). derivatives/fnirs-montage/ added (6 files).
+  - Revision 1.0.3 (2026-11-08). Manufacturer added to 28 sidecars. README: 1 disagreement between the repository record and the data; the data were kept.
+  - Revision 1.0.2 (2026-11-05). Source files (since removed) and code/ added. Unit check OK; channel layout CONSISTENT, 1 outlier recording.
+  - Revision 1.0.1 (2026-11-05). README: 3 stimulus logs start before and 9 end after the fNIRS samples, so log events are not converted. Data unchanged.
+  - Revision 1.0.0 (2026-11-05). Initial NEMAR deposit: BIDS-NIRS conversion of the public source release.
