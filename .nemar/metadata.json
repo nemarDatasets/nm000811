@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "\"NERD\" = \"Neuroimaging EEG and fNIRS Dataset\" (fNIRS subset: affective picture viewing)",
-  "description": "This dataset contains raw continuous-wave fNIRS light intensity recordings from 28 of 30 participants in the NERD (Neuroimaging EEG and fNIRS Dataset) collection. Participants viewed affective pictures from the Open Affective Standardized Image Set (OASIS) while data were recorded with a Cortivision PHOTON+ device at 760 and 850 nm. The recordings are converted to BIDS-NIRS (SNIRF) format with channel quality annotations and montage summaries. No event onsets are included.",
-  "methods_description": "fNIRS was recorded with a Cortivision PHOTON+ system using 12 measurement pairs at 760 and 850 nm, giving 24 continuous-wave amplitude channels. Sampling was irregular, at about 10 to 12.5 Hz. Participants viewed OASIS affective images. Raw intensities were converted to SNIRF without resampling or filtering.",
+  "description": "Raw continuous-wave fNIRS light intensity recordings from 28 participants who viewed affective pictures from the Open Affective Standardized Image Set (OASIS), taken from the NERD Neuroimaging EEG and fNIRS Dataset. Each participant has one continuous SNIRF recording with 24 channels at 760 and 850 nm, converted to BIDS-NIRS. Quality annotations, a template montage and summary reports are included. Event onsets are not provided because the source logs do not share a verified clock with the recordings.",
+  "methods_description": "fNIRS data were acquired with a Cortivision PHOTON+ device using 12 measurement pairs at 760 and 850 nm, giving 24 continuous-wave amplitude channels. Sampling was irregular, at roughly 10-12.5 Hz. Participants viewed OASIS affective images. Raw intensity samples were converted to SNIRF without resampling or filtering.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,10 +40,10 @@
       "term": "OASIS"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "emotion"
     },
     {
-      "term": "emotion"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -55,7 +55,7 @@
     {
       "identifier": "10.24425/bpasts.2024.152605",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000811",
@@ -74,7 +74,7 @@
     "nirs"
   ],
   "sizes": [
-    "220 MB (243 files)"
+    "65.99 MB (29 files)"
   ],
   "formats": [
     ".html",
@@ -87,5 +87,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "e649a6cd268b4c618854e912bbb4c36bc5196038418526fc6012dc77d89a3ca8"
+  "source_hash": "429b237aedee8377c578e0014541e8d470299e9b9ab7dde2b7cc07af1c9701d7"
 }
